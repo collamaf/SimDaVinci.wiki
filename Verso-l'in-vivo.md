@@ -38,7 +38,7 @@
 
   
 
-  ## Sviluppo Sonda
+## Sviluppo Sonda
 
   - Prima di andare in vivo, dobbiamo avere la certezza che le performance delle sonde di massimo siano compatibile con quelle delle nostre che abbiamo usato per i test ex-vivo e di laboratorio alla base degli studi di applicabilità
 
