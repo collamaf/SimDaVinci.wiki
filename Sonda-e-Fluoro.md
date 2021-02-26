@@ -27,7 +27,7 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 
 ## Analisi dati
 
-- Le efficienze ottenute mediante Monte Carlo sono date in input ad un file excel che le usa per valutare le rate attese nei 30 pazienti studiati al gemelli.
+- Le efficienze ottenute mediante Monte Carlo sono date in input ad un file excel che le usa per valutare le rate attese nei 30 pazienti studiati al gemelli
 
 **Percorso locale:**
 `/Users/chicco/Documents/NewLife/Sonda/Dati/StudiSuDicomRGS/StrumentiSoftwareAnalisiCaptazione/CalcoloTempiGinecoGemelli.xslx`
@@ -36,7 +36,7 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 - Il file excel produce la lista di coppie (Rate Residuo - Rate Sano) tenendo conto in entrambi i casi della presenza del fondo lontano
 - Questi valori sono dati in pasto al solito programma `FPFN.C` in batch grazie ad un programmino in python `CalcoloTempiAuto.py`, entrambi in `/Users/chicco/Documents/NewLife/Sonda/Dati/StudiSuDicomRGS/StrumentiSoftwareAnalisiCaptazione/``
 - Questo programma dà in output la lista dei tempi minimi di sampling insieme alla soglia corrispondente, che poi reinserisco a mano nel file excel
-- C'è un programmino in python `PlotGineco.ipynb` in `/Users/chicco/Documents/NewLife/Sonda/Dati/StudiSuDicomRGS/StudioGinecoGemelli` che legge direttamente l'excel e crea dei grafici riassuntivi (sono anche abbozzati nel file excel ma meno fichi):
+- C'è un programmino in python `PlotGineco.ipynb` in `/Users/chicco/Documents/NewLife/Sonda/Dati/StudiSuDicomRGS/StudioGinecoGemelli` che legge direttamente l'excel e crea dei grafici riassuntivi (sono anche abbozzati nel file excel ma meno fichi) ("6x3" e "6x2" sono i risultati per i due diversi tipi di sonde):
   ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/2a5c91899eb6be8da82768047b676308/PlotFCorr.jpg)
 
 ## Cose Capite
@@ -89,8 +89,9 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 `/Users/chicco/Documents/NewLife/Sonda/Dati/FluoroGemelliFeb2021/MisureFluoroGemelliFeb2021.xlsx`
 	- Ho poi creato uno script in `jupyther lab` che usa pyroot per fittarli: 
 `/Users/chicco/Documents/NewLife/Sonda/Dati/FluoroGemelliFeb2021/AnaFluoro.ipynb`
-	- **Scan Fondo**:
+	- **Scan Fondo e Scan Segnale**:
 ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/6303cd9ce3a68042591718bbea4c07b3/image.png)
+    
     - Interpretazione:
       - Andamento temporale:
         - Ottimo quello dei dati di "segnale", un po' meno il primo run di fondo, probabilmente a causa della termalzzazione del SiPm che era passato da temperatura esterna di qualche grado a 23°
@@ -99,11 +100,30 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
         - Per il **segnale** invece la rate misurata è un po' sotto quella prevista (~200): possibili fattori:
           - Effettivo volume utilizzato nel riempimento della cavità interna
           - Errore nell'attività specifica
-          - (difficile sia colpa della soglia nel monte carlo: la discrepanza è troppa)
+	        - (difficile sia colpa della soglia nel monte carlo: la discrepanza è troppa)
+- **Scan Soglia Fondo**:
+  ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/753cb653650075e08b0ff33a13d86364/image.png)
+    - Interpretazione:
+    	- Il range di soglia accessibile tramite interfaccia software (5-20mV) corrisponde probabilmente ad un range parecchio ridotto in termini di energia depositata, visto che porta max ad una caduta del 20% del segnale. Infatti la simulazione diceva che:
+  
+    	  ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/6fb7ba3b43440cb8b7aedb0d1e0c0c30/image.png)
+	  	- Se vogliamo studiare la possibilità di giocare con la soglia bisogna poterla spingere più avanti
+- **Scan Altezza Fluoro**:
+  ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/7b8e61df1125ac2b779105a349ea20a5/image.png)
+    - Interpretazione:
+    	- L'andamento è interessante, forse lineare nella parte centrale, sicuramente non nella parte iniziale (destra) e sopratutto nella parte finale, cioè quando resta poco volume
+    	- Questo torna grosso modo con quanto visto nel Monte Carlo, anche se è difficile fare un confronto preciso per la solita storia della misurazione sperimentale dell'altezza del liquido. Tuttavia l'andamento trovato potrebbe tornare con questo grafico: ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/4e305269d1e9b0c81d8ed43737ce884b/image.png) 
+	    		- Tagliando da destra, prima togli roba in modo marginale, nella parte centrale più massicciamente, e poi togli poco perche il grosso viene da quello che sta sotto la sonda... 	
+- **Scan Soglia Segnale**:
+  ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/748a36d3a6de7c21c94c9e32c863270b/image.png)
+    - Interpretazione:
+    	- Qui ci siamo fermati presto perche abbiamo visto che al max la rate scendeva di un 15%. Vale lo stesso discorso di sopra (bisogna poter salire di più in soglia)
 
-
-
-
+## Riassunto finale misure al gemelli
+- Ottimo accordo col Monte Carlo nella rate attesa per le misure di fondo (era lo **scopo principale** di queste misure!). L'accordo meno buono su quelle di segnale fa sospettare qualche effetto sperimentale (data la geometria, anche una piccola variazione del volume usato come sorgente cambia parecchio l'angolo solido)
+- Buon accordo col Monte Carlo anche sullo scan variando altezza liquido, anche se più difficile da quantificare
+- Lo scan in soglia pare una tecnica promettente per massimizzare l'STB in caso di fluoro, ma richiede di poter spingere piu avanti il valore di soglia
+	- Benchmark perfetto per uno studio di questo tipo sarebbe la configurazione con fluoro sia dentro che fuori! 
 
 
 ## Idee varie
