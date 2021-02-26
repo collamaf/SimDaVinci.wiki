@@ -1,7 +1,9 @@
 # Scopo:
+
 Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 
 ## Simulazioni:
+
 - Con la simulazione della sonda (`simDaVinci`) ho valutato la risposta della sonda a sorgente e "fondo vicino":
  - Segnale: volumetto di d=6mm, h=7mm, V=0.2mL
  - Fondo vicino: volumetto di d=20mm, h=10mm, V=3.14mL
@@ -16,14 +18,15 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
    - Lo concatena n volte per aumentare la statistica
  - **GEANT**
    - Uso questo file formato HEP uscito da GAMOS come sorgente di fotoni, piazzando la sonda al suo centro:
-` ./exampleb1 -Source 10 -SourceExtFile "sourceFileModP2_123MBq.txt" -Z -30 -CaseDepth 50 -NPrim 4523120`
-![Prova](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/6ea1592cafd094a752057e37e54ee74b/image.png)
+     ` ./exampleb1 -Source 10 -SourceExtFile "sourceFileModP2_123MBq.txt" -Z -30 -CaseDepth 50 -NPrim 4523120`
+     ![Prova](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/6ea1592cafd094a752057e37e54ee74b/image.png)
    - Una opportuna normalizzazione mi permette di ottenere, dal classico root file in uscita a geant, la rate attesa da fondo lontano
 
 - I risultati di questi studi sono riassunti in:
-![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/ea9fad3ebd7c004f8ec582b519dc19dd/image.png)
+  ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/ea9fad3ebd7c004f8ec582b519dc19dd/image.png)
 
 ## Analisi dati
+
 - Le efficienze ottenute mediante Monte Carlo sono date in input ad un file excel che le usa per valutare le rate attese nei 30 pazienti studiati al gemelli.
 
 **Percorso locale:**
@@ -34,30 +37,77 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 - Questi valori sono dati in pasto al solito programma `FPFN.C` in batch grazie ad un programmino in python `CalcoloTempiAuto.py`, entrambi in `/Users/chicco/Documents/NewLife/Sonda/Dati/StudiSuDicomRGS/StrumentiSoftwareAnalisiCaptazione/``
 - Questo programma dà in output la lista dei tempi minimi di sampling insieme alla soglia corrispondente, che poi reinserisco a mano nel file excel
 - C'è un programmino in python `PlotGineco.ipynb` in `/Users/chicco/Documents/NewLife/Sonda/Dati/StudiSuDicomRGS/StudioGinecoGemelli` che legge direttamente l'excel e crea dei grafici riassuntivi (sono anche abbozzati nel file excel ma meno fichi):
-![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/00638e391dd8739f9b0c09fdf2008ddf/PlotsF18.jpg)
+  ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/2a5c91899eb6be8da82768047b676308/PlotFCorr.jpg)
 
 ## Cose Capite
+
 - La tecnica potrebbe funzionare per l'ottima sensibilità ai beta, se il tumore è ragionevolemente "esposto"
 - Va sicuramente ripensato tutto l'algoritmo di cutoff pensato per il beta meno, visto che ora c'è sempre un fondo ineliminabile e aspecifico
 - Utilizzare una sonda più sottile potrebbe avere un senso, perche impatta poco nell'efficienza ai beta (tanto li conteniamo già quasi tutti) e più su quella a fondo vicino e sopratutto lontano:
-![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/d435f0e7f8ee2c7b04f2520f72c77beb/image.png)
+  ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/d435f0e7f8ee2c7b04f2520f72c77beb/image.png)
 
 
 ## Cose da capire
+
 - Nuovo algoritmo di cutoff
 - Per la simulazione del residuo è più corretto simulare un residuo più grande (al limite usare la stessa simulazione del fondo vicino) andando poi ad analizzare solo i primari originati dalla zona centrale? Un primo studio suggerisce cambiamenti del %..
 
-## Misure al gemelli
+## Misure al gemelli del 15-02-2021
+
+### Aspettative
+
 - "Matrioska" attorno a "catafalco" per studiare la risposta della sonda ad un "fondo lontano"
-![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/6b1b31828d27cb6333167dedabefd933/image.png)
+  ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/6b1b31828d27cb6333167dedabefd933/image.png)
 - Cose che ci aspettiamo di capire da queste misure:
- - Soglia in energia depositata da applicare al MC per avere i risultati sperimentali (quella che era 67keV per il Gallio)
- - Validazione della simulazione anche al variare dello spessore del liquido nella "Matrioska"
- - Validazione della simulazione variando la soglia:
-![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/9c58247bdbd44682984487d1375c2b48/image.png)
+  - Soglia in energia depositata da applicare al MC per avere i risultati sperimentali (quella che era 67keV per il Gallio)
+  - Validazione della simulazione anche al variare dello spessore del liquido nella "Matrioska"
+  - Validazione della simulazione variando la soglia:
+    ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/9c58247bdbd44682984487d1375c2b48/image.png)
+
+### Analisi Misure Gemelli 
+
+- Cosa abbiamo fatto:
+	- Misura di fondo dark counts: `1.8 CPS` 
+	- Riempita "matrioska" con 140mL di acqua (misurata con la bilancia, quantità max per evitare fuoriuscite)
+	- Inseriti i 5 mL di F18 (attività totale 0.42mCi=15.5MBq @11h09) e mescolato
+	- Inserito il catafalco (sigillato con scotch da pacchi)
+	- **Scan Fondo 1**:
+		- Avviata scansione automatica: 10s di acquisizione e 10s di attesa prima della misura successiva, per un totale di 100 misure (~30min)
+	- **Scan Soglia Fondo **:
+		- Nella stessa configurazione di liquido (145mL) abbiamo variato la soglia: 10s di acquisizione
+	- **Scan Fondo 2**:
+		- Riportata la soglia al valore iniziale (6.2) abbiamo fatto altre misure di fondo: 10s di acquisizione e 10s di attesa prima della misura successiva, per un totale di altre 60 misure (~20min
+	- **Scan Altezza Fluoro**:
+		- Effettuate misure da 60s togliendo ogni volta circa 10mL di liquido (misurazione tramite siringa + check con cilindro graduato), fino ad aver tolto 100mL
+	- **Scan Soglia Segnale**:
+		- Tolto tutto il fluoro dalla matriosca, abbiamo riempito la cavità interna al catafalco con circa 0.5mL di Fluoro e fatto misure da 60s variando la soglia
+	- **Scan Segnale **:
+		- Riportata la soglia al valore iniziale (6.2) abbiamo fatto misure sul segnale: 10s di acquisizione e 10s di attesa prima della misura successiva, per un totale di 154 misure (~50min)
+
+- Risultati
+	- I dati raccolti sono in un file excel:
+`/Users/chicco/Documents/NewLife/Sonda/Dati/FluoroGemelliFeb2021/MisureFluoroGemelliFeb2021.xlsx`
+	- Ho poi creato uno script in `jupyther lab` che usa pyroot per fittarli: 
+`/Users/chicco/Documents/NewLife/Sonda/Dati/FluoroGemelliFeb2021/AnaFluoro.ipynb`
+	- **Scan Fondo**:
+![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/6303cd9ce3a68042591718bbea4c07b3/image.png)
+    - Interpretazione:
+      - Andamento temporale:
+        - Ottimo quello dei dati di "segnale", un po' meno il primo run di fondo, probabilmente a causa della termalzzazione del SiPm che era passato da temperatura esterna di qualche grado a 23°
+      - Accordo con previsione MC:
+        - Difficile fare confronto preciso per la faticosa misurazione dell'altezza del liquido di F nel contenitore, ma il MC prevedeva per il **Fondo** una rate da 1830 in giu, quindi direi *ottimo accordo*!
+        - Per il **segnale** invece la rate misurata è un po' sotto quella prevista (~200): possibili fattori:
+          - Effettivo volume utilizzato nel riempimento della cavità interna
+          - Errore nell'attività specifica
+          - (difficile sia colpa della soglia nel monte carlo: la discrepanza è troppa)
+
+
+
+
 
 
 ## Idee varie
+
 - Giocare sulla soglia potrebbe aiutarci, secondo questo grafico:
-![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/8ea3f7cef69ca0024fc4e9556b5d4baa/image.png)
-L'idea sarebbe che salendo in soglia si uccidono più fotoni di fondo che positroni di segnale. Certo si riducono le rate assolute, ma il rapporto potrebbe essere favorevole..
+  ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/8ea3f7cef69ca0024fc4e9556b5d4baa/image.png)
+  L'idea sarebbe che salendo in soglia si uccidono più fotoni di fondo che positroni di segnale. Certo si riducono le rate assolute, ma il rapporto potrebbe essere favorevole..
