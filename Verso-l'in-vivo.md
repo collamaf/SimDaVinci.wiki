@@ -10,9 +10,9 @@
 
   - La PET con PSMA sta diventando standard per tutti i pazienti con alto rischio ("ti aspetti di trovare linfonodi malati")
   - Nei pazienti con PET positiva lo standard è effettuare **linfoadenectomia**, che può essere di *staging* o di *salvataggio* (quando il paziente ha gia avuto un primo trattamento ma mostra segni di recidiva)
-     - Questa linfoadenectomia si fa oggi *"per template"*, in cui data la situazione devi togliere un preciso numero di linfonodi
-        - In ogni caso si toglie sempre un "grappoletto" di linfonodi (""+- 1.5cm")
-     - Il problema è che semplicemente questa strategia troppo spesso non funziona: segui il template, poi alla PET vedi che il linfonodo vero è ancora lì
+    - Questa linfoadenectomia si fa oggi *"per template"*, in cui data la situazione devi togliere un preciso numero di linfonodi
+      - In ogni caso si toglie sempre un "grappoletto" di linfonodi (""+- 1.5cm")
+    - Il problema è che semplicemente questa strategia troppo spesso non funziona: segui il template, poi alla PET vedi che il linfonodo vero è ancora lì
   - Il Ga-PSMA è ancora sperimentale, ma ad un passo dall'autorizzazione definitiva, perche è già di fatto in molte "good practices"
   - Quello con Tc è un farmaco totalmente diverso (peraltro sotto patent, a differenza di quello che si usa con Ga): ad oggi in italia non autorizzato e verosimilmente non lo sarà a breve (evidentemente non interessa abbastanza se nessuno si è ancora imbarcato nell'impresa)
 
@@ -34,12 +34,95 @@
         - Manca la finalizzazione del parere della fisica sanitaria per la radioprotezione
       - Morelli manda documentazione aggiornata riguardo la certificazione
 
-  ----------------------------------
+  ------
 
   
 
 ## Sviluppo Sonda
 
-  - Prima di andare in vivo, dobbiamo avere la certezza che le performance delle sonde di massimo siano compatibile con quelle delle nostre che abbiamo usato per i test ex-vivo e di laboratorio alla base degli studi di applicabilità
+- Prima di andare in vivo, dobbiamo avere la certezza che le performance delle sonde di massimo siano compatibile con quelle delle nostre che abbiamo usato per i test ex-vivo e di laboratorio alla base degli studi di applicabilità
 
-  ### Confronto fra le sonde:
+### Confronto fra le sonde:
+
+- 3-02-2021 @Segrè:
+
+  - Abbiamo effettuato il **confronto fra le due sonde “open”**, quella di Silvio e quella di Massimo (nb: in realtà cristallo e tappo erano esattamente lo stesso, per la nota penuria di pterf., ma questo ci ha consentito di fattorizzare tutti gli effetti di elettronica, che erano quelli più da verificare). I risultati sono nel file excel (`/Users/chicco/Documents/NewLife/Sonda/Dati/MisureSondaMorelli2021.xlsx`) da cui il grafico. 
+
+    ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/b5431ff6731817067f99ba7d2d8e04aa/image.png)
+
+    - C’è un **accordo sostanzialmente buono** in tutte le configurazioni di assorbitore (anche quello peggiore in realtà si tratta di un ~3CPS di differenza). Questo ci dà la “ragionevole certezza” che abbiamo **trovato un punto di lavoro della sonda** di Massimo che la rende sostanzialmente equivalente alla nostra.
+
+- ***Next Steps***:
+
+  - **Massimo** salva questo punto di lavoro, così da non doverlo cercare mai più.
+
+### Altri aspetti fondamentali da chiarire / tener presente
+
+1. **Bio Compatibilità dei Materiali**
+
+- Abbiamo verificato che il materiale utilizzato da Massimo (stampante 3d “protesica”) risulta biocompatibile di “classe 1”, che significa che *“è compatibile con applicazioni temporanee a contatto col paziente”
+  - Ci siamo interrogati un po’ su questa definizione di “temporaneamente”, però alla fine della fiera è compito dell’ente certificante dire che il materiale utilizzato è adatto all'intended use
+  - Il filo pure è di materiale certificato
+
+2. **Resistenza del Grip alla Presa “Da Vinci”**
+
+- Abbiamo concordato che sentiremo i ginecologi del gemelli, interessatissimi nella sonda drop-in, per avere una finestra di test con un braccio Da Vinci “avanzato” (ovviamente fuor di chirurgia): ci servirà per verificare la resistenza del grip, *conditio sine qua non*
+- ***Next step***: Francesco ha contattato il Gemelli per chiedere se è possibile ottenere un braccio Da Vinci
+
+3. **Sterizzabilità della Sonda**
+
+- Massimo nella certificazione ha dichiarato che la sonda si sterilizza tramise il metodo *STERRAD* “gas-plasma”, a 40°. Questa è una tecnica che lui dice essere oramai diffusa negli ospedali. L’idea è che la sonda potrebbe essere usata in questo modo “più di una volta” (magari ~<4?), poi uno rifà il cappuccio (le componenti interne invece sarebbero salvate)
+- ***Next step***: Massimo scrive subito a Torino per avere conferma che sia disponibile questo macchinario
+
+4. **Ingenierizzazione Sonda Drop-in**
+
+- Qui abbiamo elencato alcuni punti aperti:
+
+  - **PTERFENILE**:
+    Problema più grande. Ne abbiamo pochi e già “impacchettati”, che non entrano banalmente dentro la dropin di massimo. Tre possibilità:
+
+    - A) Si usa cubetto 4x4x3mm di PTER direttamente incastrato nel case dropin. 
+      Pro: facilità realizzativa. 
+      Contro: dimensione inferiore, conterà di meno
+    - B) Silvio toglie il PVC all’anello diametro 6 altezza 4. Se sopravvive (il PTER, non silvio:D) poi lo lappa verticalmente per tornare a 3mm (dimensione “ideale” per Ga). 
+      Pro: soluzione finale nota ed efficiente. 
+      Contro: non banale realizzazione
+    - C) Silvio “gratta” con pazienza un nuovo PTER da 10mm fino a ~7, e lo include in un anello di PVC bianco che sarà poi inserito nella dropin (quindi diamtero <8.40mm). 
+      Pro: massima efficienza essendo più grande. 
+      Contro: lavoro lungo e non facile
+    - Nel frattempo **Massimo** cerca di progettare un case dropin della stessa dimensione esterna ma che riesca ad alloggiare un PTER più grande (~10mm)
+    - **Ultimi aggiornamenti**:
+      - *4-02-21*:
+        - Silvio è riuscito a rimuovere dall'"esoscheletro" il cristallo 5x3
+        - Ora dobbiamo incapsularlo in un anello che abbia diametro massimo di 8.4mm in modo da poterlo accoppiare alla sonda drop-in di massimo
+
+  - **COPERTURA FRONTE SONDA**:
+    Il prototipo attuale ha uno strato di plastica del case di ~800um: regge ma è troppo spesso (misurando a occhio e croce smezza la rate), soluzione non intelligente
+
+    - Silvio ha provato (5-02-21) a grattugiare questo strato di plastica davanti:
+
+    - In 5 step su carta abrasiva da carrozziere è sceso fino a 450 um, dove lo strato di plastica però diventa totalmente trasparente, anche se apparentemente tiene ancora ai liquidi
+
+    - **Ultimi aggiornamenti**:
+
+      - *10-02-21*:
+
+        - Grazie al Monte Carlo abbiamo studiato l'effetto di vari strati di plastica sui conteggi:
+
+        ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/b01857921678c103d4c4feb93f06467b/image.png)
+
+        - Fondamentalmente anche appena 400um di plastica (meno di quanto ottenuto finora) ammazzano parecchio segnale, oltre far passare la luce
+        - Potrebbe però essere un sacrificio necessario e inevitabile, sperando che l'elevato end point del Ga68 salvi l'efficacia della sonda...
+
+    
+
+    ------
+
+    ### Prossimi passi
+
+    - Riprendere le fila del tutto e cercare risposte sufficienti in vista dell'in vivo su questi aspetti:
+      - Inserimento PTER nella sonda dropin
+      - Copertura frontale della sonda
+    - Verificare stato approvazione protocollo @Torino
+
+    
