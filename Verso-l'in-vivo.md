@@ -1,7 +1,7 @@
 # Verso l'in-vivo
 Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
 1. **GEP-NET** (pancreas) con ***DOTATOC*** *@Gemelli* (progetto direi "storico")
-2. **GEP-NET** con ***DOTATOC*** *@IEO* (come ex-vivo)
+2. **[GEP-NET](#2-gep-net-ieo)** con ***DOTATOC*** *@IEO* (come ex-vivo)
 3. **Prostata** con ***68Ga-PSMA*** *@Torino* (progetto recente e molto più attivo)
    - Anche Bologna ci ha contattato per inserirsi in questo tipo di sperimentazione
 4. (molto più acerba, ma sta nascendo la strada che potrebbe portare ad applicazioni con 18F-FDG in tumori ginecologici @Gemelli)
