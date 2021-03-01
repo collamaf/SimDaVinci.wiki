@@ -6,7 +6,9 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
    - Anche Bologna ci ha contattato per inserirsi in questo tipo di sperimentazione
 4. (molto più acerba, ma sta nascendo la strada che potrebbe portare ad applicazioni con 18F-FDG in tumori ginecologici @Gemelli)
 
-## (1)-GEP-NET-@-Gemelli)
+(##test-test)
+
+## 1) GEP-NET @ Gemelli
 - Idea che è partita mille (~4?) anni fa:
   - Dopo tutti i test ex-vivo, usare la sonda in vivo per i Neuro Endocrini su fegato e sopratutto pancreas
   - C'è una bozza di progetto scritta da molto tempo (ex-vivo + in-vivo), che è rimbalzata varie volte. Il vero problema però è sempre stata la copertura finanziaria:
