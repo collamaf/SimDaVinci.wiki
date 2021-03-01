@@ -1,8 +1,93 @@
 # Verso l'in-vivo
+Allo stato attuale abbiamo tre percorsi "attivi" per portare la sonda in-vivo:
+1. **GEP-NET** (pancreas) con ***DOTATOC*** *@Gemelli* (progetto direi "storico")
+2. **GEP-NET** con ***DOTATOC*** *@IEO* (come ex-vivo)
+3. **Prostata** con ***68Ga-PSMA*** *@Torino* (progetto recente e molto più attivo)
+4. (molto più acerba, ma sta nascendo la strada che potrebbe portare ad applicazioni con 18F-FDG in tumori ginecologici @Gemelli)
 
-## Contesto
+## 1) GEP-NET @ Gemelli
+- Idea che è partita mille (~4?) anni fa:
+  - Dopo tutti i test ex-vivo, usare la sonda in vivo per i Neuro Endocrini su fegato e sopratutto pancreas
+  - C'è una bozza di progetto scritta da molto tempo (ex-vivo + in-vivo), che è rimbalzata varie volte. Il vero problema però è sempre stata la copertura finanziaria:
+    - INFN e Sapienza avevano all'epoca appizzato dei soldi, che però sono decaduti per invecchiamento. Abbiamo chiesto formalmente a INFN di "tenere da parte" i 2500€, ci era stato detto di si ma poi pare che non siano veramente messi da parte ma che dovremo chiederli quando serviranno
+    - Il vero collo di bottiglia è sempre stato il tipo di sperimentazione, che coinvolgendo Nucleomed non è più no-profit, e richiede quindi un percorso apposito con appositi costi (che Nucleomed non pare davvero in grado di coprire)
+  - Anche per questo a Febbraio 2021 Teresa ha sottomesso questo progetto ad un bando Roche
+  
+- ***Ultimi aggiornamenti***:
 
-- Nella primavera del 2020 siamo stati contattati dall'Ospedale Molinette di Torino nelle persone di Francesco Ceci (medico nucleare, che ci aveva conosciuto a Bologna ai tempi degli studi su pazienti PSMA) e Marco Oderda, urologo
+  - *16-02-2021*:
+
+    - Teresa ha scritto a Morelli:
+    
+    >Buongiorno Ing. Morelli, mi auguro che stia bene e che tutto procede per il meglio. 
+    >
+    >Le scrivo perché stiamo procedendo alla sottomissione al comitato etico del protocollo sperimentale con la sonda e il radiofarmaco beta meno (90Y-DOTATOC). Per poter procedere alla sottomissione, è necessario depositare il contratto tra noi e l'azienda che ci da il comodato d'uso della sonda. 
+    >
+    >In allegato, troverà il protocollo e il contratto; le chiedo la cortesia di leggere il contratto e apportare le modifiche che ritiene opportune. Una volta fatto, lo faremo vedere al nostro ufficio e solo dopo potremo procedere con la sottomissione.
+    
+    - Ne è seguita una conversazione, con Teresa che dice:
+    
+    > Quello che posso dirvi è che domani procederò con la sottomissione in AIFA del protocollo e parallelamente sentirò il comitato etico (CE) per la sottomissione del protocollo.
+    >
+    > Posso anche dirti che parlando con i nostri uffici legali ho saputo che solo dopo la sottomissione al CE e alla successiva accettazione del protocollo, i nostri uffici contatteranno i vostri per stipulare ufficialmente il contratto.
+    >
+    > Credo che questa sia una buona notizia, stiamo finalmente procedendo alla sottomissione del protocollo, ma ripeto che capisco la situazione. Ditemi voi cosa fare o come procedere. ☺
+    
+    - 
+
+- ***Action items***:
+
+  - Capire cosa si può fare, per esempio cosa rende questo percorso cosi più difficile di quello con Torino (in cui n.g. INFN e Sapienza manco compaiono)
+  - Capire se si sono risolti suddetti problemi (budget) con Gemelli
+    - Bando Roche?
+
+## 2) GEP-NET @IEO
+
+- Da sempre Bertani non vede l'ora di poter usare la sonda su paziente
+
+- L'idea sarebbe di applicarla negli stessi identici casi usati per gli ex-vivo: GEP-NET intestinali
+
+- La chirurgia qui sarebbe senza problemi in open, e quindi il collo di bottiglia non è la sonda ma la burocrazia:
+
+  - Autorizzazioni?
+  - Chi paga?
+    - Loro non hanno mai una lira per queste sperimentazioni, per questo si stava cercando un approccio "misto":
+      - Pochissimi pazienti (1-2?): vogliamo fare un "dimostratore - proof of concept", non uno studio clinico
+      - Cercare qualche tipo di "sponsorizzazione", magari dall'assicurazione, visto che è la voce di costo principale 
+
+- ***Ultimi aggiornamenti***:
+
+  - *8-02-2021*:
+
+    - Chiara Grana ci ha inoltrato comunicazione con i loro uffici:
+
+      > In sostanza dobbiamo (ri)scrivere il protocollo: Marzia ed io lavoriamo sulla parte di medicina nucleare e modifichiamo l’introduzione alla luce dei lavori pubblicati
+      >
+      > Emilio puoi modificare la parte di chirurgia?
+      >
+      > Francesco e Riccardo: cosa possiamo aggiungere per la parte della sonda?
+      >
+      > Stefano puoi verificare la parte della marcatura dell’Y-90?
+      >
+      > Poi Massimo Morelli dovrà notificare al ministero l’uso della sonda x qs studio
+
+    - Morelli ha risposto che essendo certificata l'uso non deve essere comunicato al ministero
+
+    - Quindi per ora la palla è in mano a IEO
+
+  - *22-02-2021*:
+
+    - Chiara Grana ci ha mandato il testo di un progetto da sottomettere (entro 8 marzo) per un grant "NET research foundation"
+      - A parte alcuni dettagli tecnici non chiari (chi di noi partecipa? a che titolo?), appare chiaro che questo progetto non risolverebbe per via dei tempi in gioco il problema della sperimentazione che vorremmo fare ora
+
+- ***Action items***:
+
+  - Punzecchiarli ogni tanto per non far decadere la cosa
+  - Tenere una sonda open pronta all'occorrenza
+
+## 3) PSMA @ Torino
+
+- Nella primavera del 2020 siamo stati contattati dall'Ospedale Molinette di Torino nelle persone di *Francesco Ceci* (medico nucleare, che ci aveva conosciuto a Bologna ai tempi degli studi su pazienti PSMA) e *Marco Oderda*, urologo
 
 - Costoro si sono detti "molto interessati" a portare la sonda in-vivo in caso di tumore prostatico utilizzando 68Ga-PSMA
 
@@ -16,7 +101,7 @@
   - Il Ga-PSMA è ancora sperimentale, ma ad un passo dall'autorizzazione definitiva, perche è già di fatto in molte "good practices"
   - Quello con Tc è un farmaco totalmente diverso (peraltro sotto patent, a differenza di quello che si usa con Ga): ad oggi in italia non autorizzato e verosimilmente non lo sarà a breve (evidentemente non interessa abbastanza se nessuno si è ancora imbarcato nell'impresa)
 
-  ### Stato progetto lato Torino: (aggiornato al 27-01-21)
+  ### Stato progetto lato Torino:
 
   - Il protoccollo prevede:
     - 15 pazienti con linfonodi "francamente positivi" (grado massimo dello scoring)
@@ -27,14 +112,18 @@
     - Nell'approccio standard prima si tolgono i linfonodi e poi la prostata. In teoria si può invertire se vediamo che abbiamo problemi per via del fondo da questa
     - L'ultima PET del paziente sarà <~30gg dall'intervento
     - Tipica sede dei linfonodi sono lecootturatori e iliaci esterni 
+    
   - Torino sta installando ora la nuova PET, sarà operativa da ~aprile, contano di fare 120 pazienti PET a settimana, quindi 250 PSMA all'anno, 50-80 stadiazioni chirurgiche, quindi 15 pazienti in un anno (di solito ~150 linfoadnectomie all’anno)
+  
   - **Ultimi aggiornamenti**:
     - *27-01-21*:
       - Protocollo pronto per la sottomissione al comitato etico
+      
         - Manca la finalizzazione del parere della fisica sanitaria per la radioprotezione
+      
       - Morelli manda documentazione aggiornata riguardo la certificazione
-
-  ------
+      
+------
 
   
 
@@ -44,7 +133,7 @@
 
 ### Confronto fra le sonde:
 
-- 3-02-2021 @Segrè:
+- *3-02-2021* @Segrè:
 
   - Abbiamo effettuato il **confronto fra le due sonde “open”**, quella di Silvio e quella di Massimo (nb: in realtà cristallo e tappo erano esattamente lo stesso, per la nota penuria di pterf., ma questo ci ha consentito di fattorizzare tutti gli effetti di elettronica, che erano quelli più da verificare). I risultati sono nel file excel (`/Users/chicco/Documents/NewLife/Sonda/Dati/MisureSondaMorelli2021.xlsx`) da cui il grafico. 
 
@@ -113,16 +202,27 @@
 
         - Fondamentalmente anche appena 400um di plastica (meno di quanto ottenuto finora) ammazzano parecchio segnale, oltre far passare la luce
         - Potrebbe però essere un sacrificio necessario e inevitabile, sperando che l'elevato end point del Ga68 salvi l'efficacia della sonda...
+    
+      - *26-02-21*:
+  
+        - Matthias mi ha scritto che in olanda sono in grado di fare strati fino a 100um di PEEK (una plastica nera)
+    - Sicuramente questa plastica non sarebbe opaca, ma nemmeno le altre lo sono e il problema andrebbe risolto lo stesso (foglio nero dentro)
+          - Sarebbe quindi sulla carta una ottima soluzione per la sonda per fluoro! (dove non possiamo permetterci temo di uccidere il 30% del segnale)
+  
+      - *1-3-21*:
+      
+        - Abbiamo comunicato a Morelli questa cosa del 100um di PEEK, e si è detto interessato, indagherà lato suo
+        - Nel frattempo abbiamo chiesto qualche dettaglio in più a Matthias, e buttato là se vede possibile qualche forma di *collaborazione scientifica* (cioè "senza esborso" da parte di MM)
 
     
-
+    
     ------
-
+    
     ### Prossimi passi
-
+    
     - Riprendere le fila del tutto e cercare risposte sufficienti in vista dell'in vivo su questi aspetti:
       - Inserimento PTER nella sonda dropin
       - Copertura frontale della sonda
     - Verificare stato approvazione protocollo @Torino
-
+    
     
