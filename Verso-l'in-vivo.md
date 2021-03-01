@@ -7,6 +7,7 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
 4. (molto più acerba, ma sta nascendo la strada che potrebbe portare ad applicazioni con 18F-FDG in tumori ginecologici @Gemelli)
 
 (##test-test)
+[create an anchor](#test-test)
 
 ## 1) GEP-NET @ Gemelli
 - Idea che è partita mille (~4?) anni fa:
