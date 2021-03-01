@@ -2,10 +2,10 @@
 
 Anche se formalmente le attività di sviluppo della sonda non hanno più alcun "cappello" INFN, ci sono ancora delle attività che vanno avanti con varia velocità e costanza:
 
-1. Sonda open
-2. Sonda drop-in
-3. Sonda CMOS
-4. Sonda Da Vinci
+1. Sonda [open](#1---sonda-open)
+2. Sonda [drop-in](#2---sonda-drop-in)
+3. Sonda [CMOS](#3---sonda-cmos)
+4. Sonda [Da Vinci](#4---sonda-da-vinci)
 
 
 
