@@ -1,8 +1,9 @@
 # Verso l'in-vivo
-Allo stato attuale abbiamo tre percorsi "attivi" per portare la sonda in-vivo:
+Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
 1. **GEP-NET** (pancreas) con ***DOTATOC*** *@Gemelli* (progetto direi "storico")
 2. **GEP-NET** con ***DOTATOC*** *@IEO* (come ex-vivo)
 3. **Prostata** con ***68Ga-PSMA*** *@Torino* (progetto recente e molto più attivo)
+   - Anche Bologna ci ha contattato per inserirsi in questo tipo di sperimentazione
 4. (molto più acerba, ma sta nascendo la strada che potrebbe portare ad applicazioni con 18F-FDG in tumori ginecologici @Gemelli)
 
 ## 1) GEP-NET @ Gemelli
@@ -116,13 +117,67 @@ Allo stato attuale abbiamo tre percorsi "attivi" per portare la sonda in-vivo:
   - Torino sta installando ora la nuova PET, sarà operativa da ~aprile, contano di fare 120 pazienti PET a settimana, quindi 250 PSMA all'anno, 50-80 stadiazioni chirurgiche, quindi 15 pazienti in un anno (di solito ~150 linfoadnectomie all’anno)
   
   - **Ultimi aggiornamenti**:
+    
     - *27-01-21*:
       - Protocollo pronto per la sottomissione al comitato etico
       
         - Manca la finalizzazione del parere della fisica sanitaria per la radioprotezione
-      
       - Morelli manda documentazione aggiornata riguardo la certificazione
       
+    
+## 3b) PSMA @ Bologna
+
+  - A dicembre eravamo stati contattati anche da Bologna, nelle persone di
+  
+    - *Paolo Castellucci*, medico nucleare che avevao conosciuto quando Francesco era andato a fare gli studi da loro
+    
+    - *Lorenzo Bianchi*, urologo
+  - Il loro interesse è identico a quello di Torino: prostata con 68-Ga
+  
+- Dicevano:
+  
+  >"Gent.mo Dott. Collamati,
+  >
+  >Mi chiamo Lorenzo Bianchi e sono urologo dell’Università di Bologna (Policlinico Sant’Orsola, Prof. Brunocilla e Prof. Schiavina).
+  >
+  >Insieme al team della Medicina Nucleare di Bologna (Prof. Fanti e Dott. Castellucci) da tempo stiamo lavorando su applicazione della PET PSMA nei pazienti con tumore prostatico visti anche i numeri considerevoli di PET eseguite presso la Medicina Nucleare.
+  
+  > A tal proposito vorremmo aprire come filone di ricerca l’applicazione della PET PSMA alla chirurgia (chirurgia robotica radioguidata) e abbiamo letto con interesse il paper scritto dal vostro gruppo (A DROP-IN beta probe for robot-assisted Ga-PSMA radioguided surgery: first ex vivo technology evaluation using prostate cancer specimens) recentemente pubblicato su EJNMMI
+  >
+  > L’idea di sviluppare una sonda drop in per emissioni beta che consenta di usare il PSMA marcato con 68Ga è molto allettante per identificare le potenziali sedi metastatiche (quindi per linfoadenectomie di sentinella) ed eviterebbe i problemi legati ad approvazione di nuova molecola marcata con Tc per utilizzare sonda gamma.
+  >
+  > Pertanto con questa mail vorremo avere alcune informazioni in merito alla ricerca che state attuando, se la sonda che avete sviluppato (DROP IN per emissioni beta) è disponibile (viene prodotta quindi acquistabile?) e se le vostre ricerche stanno proseguendo e in che direzione futura per valutare se “investire" in questo filone di ricerca e se site disposti a collaborare con il nostro centro.
+  
+  - **Ultimi aggiornamenti**:
+  
+    - *28-12-20*:
+      - Abbiamo avuto una call. Ribadito che sono molto interessati per identici motivi dei torinesi
+      - Siamo rimasti che cercavano di sfruttare le conoscenze con Torino (Francesco Ceci viene dalla scuola di bologna) per copiarne il protocollo (o magri proprio cercare di inserircisi)
+
+## 4) Gineco con 18F-FDG
+- Idea: 
+  - *Se la sonda si difende con 18F, possiamo (dobbiamo!) andare là dove nessuno ha osato andare*
+    - Caso perfetto è quello di tumori ginecologici: captano FDG, ma la gamma-RGS è preclusa dall'abbondante fondo aspecifico per via della "densità" di organi emittenti
+    - Sarebbe chirurgia principalmente open, di "eviscerazione totale" in caso di recidiva di tumore della cervice
+- Partner:
+  - *Angela Collarino* e *Anita Fiorit*, medicina nucleare del gemelli
+  - *Nicolò Bizzarri*, giovane chirurgo del Gemelli ("scuola Prof. *Scambia*")
+- Svolgimento:
+  - Abbiamo fatto uno studio di fattibilità su immagini PET che tramite le solite simulazioni MC ci permette di dire che "la sonda parrebbe funzionare"
+    - La novità clamorosa rispetto al passato è il dover lavorare in condizioni di elevato fondo (~400CPS)
+    - Misure sperimentali su F liquido confermano le stime fatte dal MC per la sensibilità a questo fondo
+- Programma futuro:
+  - Breve termine:
+    - Scrittura (già in corso) di articolo "studio di fattibilità", di fatto come i nostri N precedenti
+  - Medio termine:
+    - Scrittura protocollo per sperimentazione ex-vivo e in-vivo
+  - Lungo termine:
+    - Sperimentazione clinica
+- **Ultimi aggiornamenti**
+  - *feb-2021*:
+    - Francesco Silvio e Riccardo hanno fatto al Gemelli misure su F18 per confermare il MC
+  - *01-03-21*:
+    - Francesco è in contatto con il chirurgo per chiarire bene il caso applicativo: la visione insieme di un video della chirurga ci aiuterebbe ad immaginare il nuovo "algoritmo" necessario in presenza di fondo
 ------
 
   
