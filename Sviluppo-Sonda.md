@@ -22,8 +22,10 @@ Anche se formalmente le attività di sviluppo della sonda non hanno più alcun "
   - Strato di 15um di Alluminio davanti
   - SiPm 3x3 mm al centro
   - Soglia impostata a 6mV
-
-
+  
+  ------
+  
+  
 
 ## 2 - Sonda Drop-in
 
@@ -124,14 +126,60 @@ Anche se formalmente le attività di sviluppo della sonda non hanno più alcun "
 
           - Abbiamo comunicato a Morelli questa cosa del 100um di PEEK, e si è detto interessato, indagherà lato suo
           - Nel frattempo abbiamo chiesto qualche dettaglio in più a Matthias, e buttato là se vede possibile qualche forma di *collaborazione scientifica* (cioè "senza esborso" da parte di MM)
+          
+        - *8-03-21*:
+        
+          - Morelli si è triggerato su questa cosa del PEEK da 100um, e sta lavorando ad una sonda "scavata" nel PEEK, mantenendo cioè la stessa idea di "cappuccio avvistato"
+        
+          - Silvio ha pensato la struttura interna:
+        
+          > Per instrumentare questo guscio io suggerisco di realizzare un assemblato “definitivo”
+            > (cioe’ non pensato  facilmente smontabile nei suoi elementi ) 
+            > la cui corretta realizzazione puo’ essere verificata passo passo.
+            > La “supposta” e’ fatta, a partire dalla parte a contatto con il paziente:
+            >
+            > \- uno/due fogli di film supernero (da verificare quanti)
+            > \- uno/due strati di Mylar alluminato da 5um (riflettore)
+            > \- cristallo di pterfenile nel suo holder circolare bianco + nero
+            > -SipM nel suo holder
+            >
+            > In particolare: Mylar e film supernero sono incollati con colla
+            > nera alla parte nera dell’holder del cristallo. (questo evita rientri della luce laterali)
+            > L’holder del Sipm e’ incollato sul retro dell’holder del cristallo
+            >
+            > La supposta, testata e verificata si inserisce nel guscio.
+        
+        - *10-3-21*:
+        
+          - Dalton ha fatto delle misure di light tightness del foglio nero:
+        
+          > La situazione è la seguente:
+          >
+          > Fondo: 1.01 cps
+          >
+          > (misurato chiudendo con il pongo nero il foro)
+          >
+          > 1 Foglio nero: 1.31 - 1.24 cps
+          >
+          > 2 Fogli neri: 1.48 - 1.31 cps
+          >
+          > Come vedete già con 1 Foglio nero abbiamo un valore in cps confrontabile con quello del fondo.
+          >
+          > La situazione con 1 e 2 fogli è praticamente invariata.
+          >
+          > Ho fatto anche una prova di misura con il setup in misura senza fogli neri tra sonda e foro (giusto per capire se il SiPM prende veramente luce dal foro).
+          >
+          > Ho fatto l’acquisizione ad 1 secondo (per non rischiare di rovinare il SiPM) e la risposta dell’elettronica saturava (quindi direi che il potere “coprente” del materiale è veramente molto molto alto).
+        
+          - Soluzione molto promettente! Resta "solo" da capire come assemblare i vari componenti della sonda
 
   ### Prossimi passi
 
 
-- Riprendere le fila del tutto e cercare risposte sufficienti in vista dell'in vivo su questi aspetti:
+- Cercare di concretizzare l'approccio "foglio nero + case PEEK":
 
-    - Inserimento PTER nella sonda dropin
-    - Copertura frontale della sonda
+    - Prevedere per la settimana del 22 Marzo una call con Morelli per aggiornarci, a cui arriveremo con la proposta di Silvio di struttura interna
+    - A quel punto si può realizzare il prototipo e fare misure in lab-facc
 
 
 
