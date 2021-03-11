@@ -153,5 +153,5 @@
 - Francesco comincia a guardare l'esempio di Geant con il fantoccio ICRP 110
 - Riccardo e Silvio pensano alle misure per le efficienze dei rivelatori
 - Accordo di Ricerca Collaborativa con IFO e Umberto Primo
-  - Probabilmente necessario per permettere a Riccardo di andare a fare le misure in sicurezza
-  - Con INFN chiariremo la strategia migliore da seguire e la proporremo agli altri contraenti
+  - Necessario per permettere a Riccardo di andare a fare le misure in sicurezza
+  - Scrittura accordo in corso
