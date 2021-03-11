@@ -5,27 +5,28 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 ## Simulazioni:
 
 - Con la simulazione della sonda (`simDaVinci`) ho valutato la risposta della sonda a sorgente e "fondo vicino":
- - Segnale: volumetto di d=6mm, h=7mm, V=0.2mL
- - Fondo vicino: volumetto di d=20mm, h=10mm, V=3.14mL
+ - Segnale:
+    - Volumetto di d=6mm, h=7mm, V=0.2mL
+ - Fondo vicino:
+    - Columetto di d=20mm, h=10mm, V=3.14mL
 - Per il "Fondo Lontano" ho usato una simulazione in due step: GAMOS+GEANT:
- - **GAMOS**
-   - Prendo PET/CT di un paziente con piccola massa tumorale nell'utero
-   - Modificata a mano per rimuovere anormale captazione di farmaco in utero e vescica (visto che poi sarà cateterizzato)
-   - Aggiunta a mano una ROI sferica nella zona di interesse
-   - Gamos genera il F e salva lo spettro di fotoni che attraversa questa sfera e li salva su file di testo
- - Questo file di testo è processato da un programma in python che:
-   - Lo traduce in formato HEP per poter essere usato in GEANT
-   - Lo concatena n volte per aumentare la statistica
- - **GEANT**
-   - Uso questo file formato HEP uscito da GAMOS come sorgente di fotoni, piazzando la sonda al suo centro:
-     ` ./exampleb1 -Source 10 -SourceExtFile "sourceFileModP2_123MBq.txt" -Z -30 -CaseDepth 50 -NPrim 4523120`
-     ![Prova](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/6ea1592cafd094a752057e37e54ee74b/image.png)
-   - Una opportuna normalizzazione mi permette di ottenere, dal classico root file in uscita a geant, la rate attesa da fondo lontano
-
+   - **GAMOS**
+     - Prendo PET/CT di un paziente con piccola massa tumorale nell'utero
+     - Modificata a mano per rimuovere anormale captazione di farmaco in utero e vescica (visto che poi sarà cateterizzato)
+     - Aggiunta a mano una ROI sferica nella zona di interesse
+     - Gamos genera il F e salva lo spettro di fotoni che attraversa questa sfera e li salva su file di testo
+   - Questo file di testo è processato da un programma in python che:
+     - Lo traduce in formato HEP per poter essere usato in GEANT
+     - Lo concatena n volte per aumentare la statistica
+   - **GEANT**
+     - Uso questo file formato HEP uscito da GAMOS come sorgente di fotoni, piazzando la sonda al suo centro:
+       ` ./exampleb1 -Source 10 -SourceExtFile "sourceFileModP2_123MBq.txt" -Z -30 -CaseDepth 50 -NPrim 4523120`
+       ![Prova](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/6ea1592cafd094a752057e37e54ee74b/image.png)
+     - Una opportuna normalizzazione mi permette di ottenere, dal classico root file in uscita a geant, la rate attesa da fondo lontano
 - I risultati di questi studi sono riassunti in:
   ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/ea9fad3ebd7c004f8ec582b519dc19dd/image.png)
 
-## Analisi dati
+## Analisi dati ottenuti da PET
 
 - Le efficienze ottenute mediante Monte Carlo sono date in input ad un file excel che le usa per valutare le rate attese nei 30 pazienti studiati al gemelli
 
@@ -39,6 +40,10 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 - C'è un programmino in python `PlotGineco.ipynb` in `/Users/chicco/Documents/NewLife/Sonda/Dati/StudiSuDicomRGS/StudioGinecoGemelli` che legge direttamente l'excel e crea dei grafici riassuntivi (sono anche abbozzati nel file excel ma meno fichi) ("6x3" e "6x2" sono i risultati per i due diversi tipi di sonde):
   ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/2a5c91899eb6be8da82768047b676308/PlotFCorr.jpg)
 
+- **Prossimi passi**:
+  - Scrittura articolo medico:
+    - Approccio: *"la nostra sonda vede talmente bene i positroni che riesce a fare RGS anche con beta+. Fra le possibili limitazioni all'efficacia c'è la variazione del fondo, che richiede uno studio dedicato ad esempio con test in-vivo"*
+
 ## Cose Capite
 
 - La tecnica potrebbe funzionare per l'ottima sensibilità ai beta, se il tumore è ragionevolemente "esposto"
@@ -50,7 +55,8 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 ## Cose da capire
 
 - Nuovo algoritmo di cutoff
-- Per la simulazione del residuo è più corretto simulare un residuo più grande (al limite usare la stessa simulazione del fondo vicino) andando poi ad analizzare solo i primari originati dalla zona centrale? Un primo studio suggerisce cambiamenti del %..
+- Per la simulazione del residuo è più corretto simulare un residuo più grande (al limite usare la stessa simulazione del fondo vicino) andando poi ad analizzare solo i primari originati dalla zona centrale?
+  - Un primo studio suggerisce cambiamenti del %..
 
 ## Misure al gemelli del 15-02-2021
 
@@ -113,7 +119,7 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
     - Interpretazione:
     	- L'andamento è interessante, forse lineare nella parte centrale, sicuramente non nella parte iniziale (destra) e sopratutto nella parte finale, cioè quando resta poco volume
     	- Questo torna grosso modo con quanto visto nel Monte Carlo, anche se è difficile fare un confronto preciso per la solita storia della misurazione sperimentale dell'altezza del liquido. Tuttavia l'andamento trovato potrebbe tornare con questo grafico: ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/4e305269d1e9b0c81d8ed43737ce884b/image.png) 
-	    		- Tagliando da destra, prima togli roba in modo marginale, nella parte centrale più massicciamente, e poi togli poco perche il grosso viene da quello che sta sotto la sonda... 	
+	        		- Tagliando da destra, prima togli roba in modo marginale, nella parte centrale più massicciamente, e poi togli poco perche il grosso viene da quello che sta sotto la sonda... 	
 - **Scan Soglia Segnale**:
   ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/748a36d3a6de7c21c94c9e32c863270b/image.png)
     - Interpretazione:
@@ -124,6 +130,12 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 - Buon accordo col Monte Carlo anche sullo scan variando altezza liquido, anche se più difficile da quantificare
 - Lo scan in soglia pare una tecnica promettente per massimizzare l'STB in caso di fluoro, ma richiede di poter spingere piu avanti il valore di soglia
 	- Benchmark perfetto per uno studio di questo tipo sarebbe la configurazione con fluoro sia dentro che fuori! 
+- **Prossimi passi**
+  - Possibile pensare una seconda campagna di misure su F al Gemelli, in cui:
+    - Acquisire le forme d'onda (al posto della rate) per analizzarle poi a posteriori per pensare giochi con la soglia
+    - Rifare la misura col fluoro dentro il catafalco, cercando di evitare effetti di "bolla"
+    - Il gioco della soglia potrebbe farsi anche in configurazione "fondo+segnale"..
+  - L'idea è che una seconda campagna di misure potrebbe darci abbastanza materiale da produrre un articoletto "tecnico", che faccia da spalla a quello Gineco
 
 
 ## Idee varie
