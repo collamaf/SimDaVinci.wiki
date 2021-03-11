@@ -14,7 +14,11 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
     - Il vero collo di bottiglia è sempre stato il tipo di sperimentazione, che coinvolgendo Nucleomed non è più no-profit, e richiede quindi un percorso apposito con appositi costi (che Nucleomed non pare davvero in grado di coprire)
   - Anche per questo a Febbraio 2021 Teresa ha sottomesso questo progetto ad un bando Roche
   
-- ***Ultimi aggiornamenti***:
+- **Stato Attuale** (*11-03-21*):
+
+  - Teresa ha "accelerato" e chiesto a Morelli di "aggiornare" le scartoffie in vista della sottomissione al comitato etico
+
+- **Cronologia**:
 
   - *16-02-2021*:
 
@@ -34,7 +38,16 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
     >
     > Credo che questa sia una buona notizia, stiamo finalmente procedendo alla sottomissione del protocollo, ma ripeto che capisco la situazione. Ditemi voi cosa fare o come procedere. ☺
     
-    - 
+  - *8-03-2021*:
+
+    - Morelli ha scritto a Teresa:
+
+      > Ok per il comodato al quale dobbiamo aggiungere dei dati quali data ed altre info.
+      > Anche il documento di Protocollo clinico sembra andare bene.
+      > Quale data avere in mente per far partire il tutto?
+      > Compatibilmente con il covid fateci sapere quando fare una videocall.
+
+    - _
 
 - ***Action items***:
 
@@ -168,7 +181,8 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
     - Misure sperimentali su F liquido confermano le stime fatte dal MC per la sensibilità a questo fondo
 - Programma futuro:
   - Breve termine:
-    - Scrittura (già in corso) di articolo "studio di fattibilità", di fatto come i nostri N precedenti
+    - Scrittura (già in corso) di articolo "studio di fattibilità", di fatto come i nostri N precedenti:
+      - Approccio: *"la nostra sonda vede talmente bene i positroni che riesce a fare RGS anche con beta+. Fra le possibili limitazioni all'efficacia c'è la variazione del fondo, che richiede uno studio dedicato ad esempio con test in-vivo"*
   - Medio termine:
     - Scrittura protocollo per sperimentazione ex-vivo e in-vivo
   - Lungo termine:
@@ -178,3 +192,5 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
     - Francesco Silvio e Riccardo hanno fatto al Gemelli misure su F18 per confermare il MC
   - *01-03-21*:
     - Francesco è in contatto con il chirurgo per chiarire bene il caso applicativo: la visione insieme di un video della chirurga ci aiuterebbe ad immaginare il nuovo "algoritmo" necessario in presenza di fondo
+  - *05-03-21*:
+    - Francesco ha fatto una call con il chirurgo per capire il caso applicativo
