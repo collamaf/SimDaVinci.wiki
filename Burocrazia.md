@@ -167,11 +167,19 @@ Purtroppo sembra di fatto un altro accordo che richiederà altra firma a ciascun
 
 - **Scopo**:
   - Impostare bene e alla luce del sole la collaborazione che ci servirà per fare misure in primis a IFO e poi magari all'umberto primo
-- **Stato attuale**:
-  - L'*8 marzo 2021* abbiamo in programma una call con TT INFN per capire la strada da seguire
-  - Se si tratterà di stilare un "accordo di ricerca collaborativa" dovremo lavorare con le altre parti a quel documento
+- **Stato attuale **(11-3-21):
+  - Stiamo lavorando al draft dell'Accordo di Ricerca Collaborativa, quando avremo buttato giù una prima versione inviteremo TT a lavorare al [documento condiviso](https://istnazfisnucl-my.sharepoint.com/:w:/g/personal/collamaf_infn_it/EX57dyAJI85AlJxJVOVTcVcBINJoLT0dMb6883qZ4PECFg?e=cetCrg)
+- **Prossimi step**:
+  - Una volta prodotta la versione "INFN approved" dell'accordo di ricerca collaborativa lo sottometteremo agli altri contraenti
+- **Cronologia**:
+  - L'*8 marzo 2021* abbiamo fatto una call con TT INFN per capire la strada da seguire
+    - Come previsto la via da seguire è quella dell' "Accordo di Ricerca Collaborativa"
+    	- Per evitare di dover "cedere troppa parte" della proprietà intellettuale, ci è stato suggerito di impostarla come *"INFN ha un prototipo di rivelatore innovativo per la dosimetria in radio metabolica, e intende validarlo grazie a IFO e Umberto Primo"* 
 
 ## Brevetto Sonda USA
+
+- Il 7 Marzo 2021 sono decaduti i termini finali di risposta alle obiezioni
+- Dopo la rinuncia formale di Morelli, Sapienza ha evitato persino di rispondere alle nostre sollecitazioni, lasciandolo cadere così
 
 ## Brevetto Sonda EU
 
