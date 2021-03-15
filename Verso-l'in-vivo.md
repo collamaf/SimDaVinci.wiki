@@ -1,4 +1,7 @@
 # Verso l'in-vivo
+
+***Last update: 15-03-2021***
+
 Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
 1. **[GEP-NET](#1-gep-net--gemelli)** (pancreas) con ***DOTATOC*** *@Gemelli* (progetto direi "storico")
 2. **[GEP-NET](#2-gep-net-ieo)** con ***DOTATOC*** *@IEO* (come ex-vivo)
@@ -106,7 +109,10 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
     
   - *5-03-2021*:
 
-    - Chiara Grana ci ha inviato il testo della LOI sottomessa per questo progetto (alla fine senza che fossero stati necessari quei file firmati da noi.. bah)
+    - Chiara Grana ci ha inviato il testo della LOI sottomessa per questo progetto (alla fine senza che fossero stati necessari quei file firmati da noi.. bah):
+
+[Project Summary Statement.pdf](https://github.com/collamaf/SimDaVinci/files/6141007/Project.Summary.Statement.pdf)
+
 
 - ***Action items***:
 
@@ -208,3 +214,5 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
     - Francesco è in contatto con il chirurgo per chiarire bene il caso applicativo: la visione insieme di un video della chirurga ci aiuterebbe ad immaginare il nuovo "algoritmo" necessario in presenza di fondo
   - *05-03-21*:
     - Francesco ha fatto una call con il chirurgo per capire il caso applicativo
+  - *10-03-21*:
+    - Fatto "Brainstorming Fluoro" per ragionare come concretizzare l'articolo
