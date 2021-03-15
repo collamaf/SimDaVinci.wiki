@@ -47,7 +47,17 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
       > Quale data avere in mente per far partire il tutto?
       > Compatibilmente con il covid fateci sapere quando fare una videocall.
 
-    - _
+  - *15-03*-2021:
+
+    - Teresa risponde a Massimo:
+
+      > Buongiorno Ing. Morelli,
+      >
+      > la ringrazio per il feedback.
+      >
+      > L'idea è di partire per i primi di giugno, se tutto va bene e se il CE e l'AIFA danno l'ok.
+
+    - Propone una call per chiarire i dettagli. Vediamo quando e casomai ci inseriamo
 
 - ***Action items***:
 
@@ -93,6 +103,10 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
 
     - Chiara Grana ci ha mandato il testo di un progetto da sottomettere (entro 8 marzo) per un grant "NET research foundation"
       - A parte alcuni dettagli tecnici non chiari (chi di noi partecipa? a che titolo?), appare chiaro che questo progetto non risolverebbe per via dei tempi in gioco il problema della sperimentazione che vorremmo fare ora
+    
+  - *5-03-2021*:
+
+    - Chiara Grana ci ha inviato il testo della LOI sottomessa per questo progetto (alla fine senza che fossero stati necessari quei file firmati da noi.. bah)
 
 - ***Action items***:
 
