@@ -1,6 +1,6 @@
 # Verso l'in-vivo
 
-***Last update: 15-03-2021***
+***Last update: 18-03-2021***
 
 Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
 1. **[GEP-NET](#1-gep-net--gemelli)** (pancreas) con ***DOTATOC*** *@Gemelli* (progetto direi "storico")
