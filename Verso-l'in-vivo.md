@@ -17,9 +17,13 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
     - Il vero collo di bottiglia è sempre stato il tipo di sperimentazione, che coinvolgendo Nucleomed non è più no-profit, e richiede quindi un percorso apposito con appositi costi (che Nucleomed non pare davvero in grado di coprire)
   - Anche per questo a Febbraio 2021 Teresa ha sottomesso questo progetto ad un bando Roche
   
-- **Stato Attuale** (*11-03-21*):
+- **Stato Attuale** (*18-03-21*):
 
-  - Teresa ha "accelerato" e chiesto a Morelli di "aggiornare" le scartoffie in vista della sottomissione al comitato etico
+  - Call Gemelli-Morelli con noi come "fluidificatori": 
+    - Morelli controlla gli ultimi dettagli dei documenti e li manda a Gemelli
+    - Gemelli sottomette a AIFA e Comitato Etico entro metà aprile
+    - Dopo approvazine Comitato Etico avremo contratti per INFN-Sapienza
+    - Aspetti di budget sembrano risolti, anche senza sapere ancora del bando Roche
 
 - **Cronologia**:
 
@@ -62,11 +66,22 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
 
     - Propone una call per chiarire i dettagli. Vediamo quando e casomai ci inseriamo
 
+ - *18-03*-2021:
+
+    - Call Gemelli-Morelli con noi come "fluidificatori":
+      - Il protoccollo è in sottomissione ad AIFA
+      - Per poter andare al Comitato Etico servono i documenti definitivi di Nucleomed
+        - Massimo raccoglie dubbi e dati necessari per sottoporli all'ufficio preposto del Gemelli
+      - Prossimo Comitato Etico è metà aprile
+      - Scala ragionevole di tempi "fine giugno"
+        - Teresa chiede per capire quando avremo in mano una bozza di documento per INFN-Sapienza
+      - Quando si ha l'approvazione del Comitato Etico Gemelli produce contratto che puo mandare a INFN-Sapienza
+
 - ***Action items***:
 
   - Capire cosa si può fare, per esempio cosa rende questo percorso così più difficile di quello con Torino (in cui n.b. INFN e Sapienza manco compaiono)
   - Capire se si sono risolti suddetti problemi (budget) con Gemelli
-    - Bando Roche?
+    - Bando Roche, darà risposta il 1 aprile
 
 ## 2) GEP-NET @IEO
 
