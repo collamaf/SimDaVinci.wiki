@@ -1,5 +1,7 @@
 # Sviluppo Nuovi Radio Farmaci
 
+***Last update: 18-03-2021***
+
 ## Obiettivo
 
 Aumentare il numero di casi applicativi per la nostra sonda intraoperatoria
@@ -108,7 +110,9 @@ Due strade sono state avviate:
       >
       > For your information, one of our previous post-docs did some preliminary studies with 90Y-labeled nanobodies and could assess the uptake in different organs/tiissues with our gamma counter. The results were nevertheless a bit variable (for the reasons discussed in the meeting), but stiill usable. It will thus require a bit of optimization/standardization but thus feasible. Of course we will also include the alpha-camera.
 
-    - Palla a loro!
+  - *18-02-21*
+  
+    - Giordano li sollecita
 
 
 
