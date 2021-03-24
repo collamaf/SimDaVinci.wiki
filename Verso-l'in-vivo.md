@@ -1,6 +1,6 @@
 # Verso l'in-vivo
 
-***Last update: 18-03-2021***
+***Last update: 24-03-2021***
 
 Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
 1. **[GEP-NET](#1-gep-net--gemelli)** (pancreas) con ***DOTATOC*** *@Gemelli* (progetto direi "storico")
@@ -125,14 +125,34 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
   - *5-03-2021*:
 
     - Chiara Grana ci ha inviato il testo della LOI sottomessa per questo progetto (alla fine senza che fossero stati necessari quei file firmati da noi.. bah):
-
-[Project Summary Statement.pdf](https://github.com/collamaf/SimDaVinci/files/6141007/Project.Summary.Statement.pdf)
+      [Project Summary Statement.pdf](https://github.com/collamaf/SimDaVinci/files/6141007/Project.Summary.Statement.pdf)
+    
+  - *22-03-2021*:
+  
+    - Chiara Grana ci invia una versione rivista del vecchio protocollo con l'intenzione di usarlo per chiedere fondi a IEO:
+  
+    > Ho modificato il vecchio protocollo che vi invio per una vostra lettura/modifica
+    >
+    > Vorrei provare a chiedere i fondi alla Fondazione IEO
+  
+    - Riccardo risponde che
+  
+    > A parte la svista di aver omesso Francesco dai co-sperimentatori, credo che sia per noi importante chiarire il nostro ruolo (che a questo punto è di meri analisti di dati) e invece capire come introdurre NucleoMED, produttore della sonda e dunque responsabile del suo funzionamento.
+    >
+    > Quanto tempo abbiamo per rileggere e rifletterci?
+  
+    - Chara risponde:
+  
+    > Mi piacerebbe iniziare la “trafila” comitato etico nell’arco di un mese
+    >
+    > Per la parte della sonda non ho scritto nulla, non sapendo come inserirli
 
 
 - ***Action items***:
 
-  - Punzecchiarli ogni tanto per non far decadere la cosa
-  - Tenere una sonda open pronta all'occorrenza
+
+      - Punzecchiarli ogni tanto per non far decadere la cosa
+      - Tenere una sonda open pronta all'occorrenza
 
 ## 3) PSMA @ Torino
 
