@@ -1,6 +1,6 @@
 # Sviluppo Nuovi Radio Farmaci
 
-***Last update: 18-03-2021***
+***Last update: 24-03-2021***
 
 ## Obiettivo
 
@@ -113,6 +113,16 @@ Due strade sono state avviate:
   - *18-02-21*
   
     - Giordano li sollecita
+    
+  - *24-03-21*
+  
+    - Giordano sollecita di nuovo:
+  
+    > Dear Sophie, dear Peter,
+    >
+    > we in Rome are anxious to proceed with our common research plans; please accept my kind reminder as to try to obtain an agreement proof by your contract department.
+    >
+    > Sincerely,
 
 
 
