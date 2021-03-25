@@ -1,6 +1,6 @@
 # Sviluppo Nuovi Radio Farmaci
 
-***Last update: 24-03-2021***
+***Last update: 25-03-2021***
 
 ## Obiettivo
 
@@ -123,6 +123,23 @@ Due strade sono state avviate:
     > we in Rome are anxious to proceed with our common research plans; please accept my kind reminder as to try to obtain an agreement proof by your contract department.
     >
     > Sincerely,
+    
+  - *25-03-21*
+  
+    - Sophie risponde mandandoci il draft e chiedendo:
+  
+    > We just have a few more questions that need clarification:
+    >
+    > - Will the antibody already be DOTA-conjugated or do we need to do that here?
+    > - I do not recall from our meeting, but did you have a specific cell line in mind for the tumor model, or should we purchase one? 
+    > - Do you have any price offer for the 90Y? (now an indicative prize is included, but should be adapted to the prize of the company). 
+  
+    - Questi i files:
+  
+      [24032021_Project description and costs.docx](https://github.com/collamaf/SimDaVinci/files/6203824/24032021_Project.description.and.costs.docx)
+      [Research collaboration agreement.docx](https://github.com/collamaf/SimDaVinci/files/6203826/Research.collaboration.agreement.docx)
+  
+  - 
 
 
 
