@@ -1,6 +1,6 @@
 # Verso l'in-vivo
 
-***Last update: 24-03-2021***
+***Last update: 25-03-2021***
 
 Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
 1. **[GEP-NET](#1-gep-net--gemelli)** (pancreas) con ***DOTATOC*** *@Gemelli* (progetto direi "storico")
@@ -146,13 +146,18 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
     > Mi piacerebbe iniziare la “trafila” comitato etico nell’arco di un mese
     >
     > Per la parte della sonda non ho scritto nulla, non sapendo come inserirli
+    
+  - *25-03-21*:
+  
+    - Chiacchierata Riccardo Silvio e Francesco: come procedere?
+      - Decidiamo di chiedere di partecipare solamente per la parte di "analisi e interpretazione dati"
+      - Deve essere chiaro che tutta la questione sonda pertiene solo a NUCLEOmed
+      - Riccardo lo comunica a Chiara
 
 
 - ***Action items***:
-
-
-      - Punzecchiarli ogni tanto per non far decadere la cosa
-      - Tenere una sonda open pronta all'occorrenza
+     - Punzecchiarli ogni tanto per non far decadere la cosa
+  - Tenere una sonda open pronta all'occorrenza
 
 ## 3) PSMA @ Torino
 
