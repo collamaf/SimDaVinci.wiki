@@ -1,6 +1,6 @@
 # Sviluppo Nuovi Radio Farmaci
 
-***Last update: 25-03-2021***
+***Last update: 26-03-2021***
 
 ## Obiettivo
 
@@ -139,7 +139,20 @@ Due strade sono state avviate:
       [24032021_Project description and costs.docx](https://github.com/collamaf/SimDaVinci/files/6203824/24032021_Project.description.and.costs.docx)
       [Research collaboration agreement.docx](https://github.com/collamaf/SimDaVinci/files/6203826/Research.collaboration.agreement.docx)
   
-  - 
+  - *26-03-21*
+  
+    - Riunione Francesco Riccardo e Dante per ragionare sui documenti ricevuti e i prossimi passi:
+      - Impressione che sia ottima chance ("imperdibile"), costo e tipo sembrano compatibili con POC mise
+      - Alla riunione di settimana prox (kickoff POC MISE) chiederemo se il tipo di spesa è ammesso
+      - Restano da capire gli aspetti del contratto, in particolare
+        - Chi lo firma? Ci siamo orientati a Sapienza INFN e Gemelli
+          - E' chiaro che ogni attore aggiunto significa mesi persi nella trafila burocratica
+        - Chi ci aiuta a compilarlo? Forse l'unico ente con un ufficio degno di questo nome è INFN
+          - Francesco li contatta per avere opinione sul testo da loro proposto
+        - Per come è messo ora la proprietà intellettuale della metodica sviluppata è totalmente loro
+          - Chiediamo a INFN se è troppo sbilanciato
+          - In caso possiamo provare a trattare, ma ricordando che loro hanno il coltello dalla parte del manico
+      - Fatto doodle per riunione con gruppo settimana prox in cui raccogliere la risposta per i belgi
 
 
 
