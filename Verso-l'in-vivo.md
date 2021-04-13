@@ -1,6 +1,6 @@
 # Verso l'in-vivo
 
-***Last update: 25-03-2021***
+***Last update: 13-04-2021***
 
 Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
 1. **[GEP-NET](#1-gep-net--gemelli)** (pancreas) con ***DOTATOC*** *@Gemelli* (progetto direi "storico")
@@ -153,10 +153,30 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
       - Decidiamo di chiedere di partecipare solamente per la parte di "analisi e interpretazione dati"
       - Deve essere chiaro che tutta la questione sonda pertiene solo a NUCLEOmed
       - Riccardo lo comunica a Chiara
+    
+  - 13-04-21:
+  
+    - Emilio:
+      - Vogliamo provare la sonda in-vivo rifacendo esattamente quanto fatto ex-vivo
+      - Bisogna rifare protocollo tale e quale al primo
+      - Fare due pazienti:
+        - Primo "facile": primitivo e linfonodo metastatico
+        - Secondo caso "difficile": solo captazioni linfonodali per andare "a caccia"
+      - Problema: chi paga? Emilio propone NUCLEOmed
+    - Papi:
+      - Il DOTATOC che si usa ora non è più quello dei protocolli vecchi: va rifatto l' "INPD" (?)
+      - Va chiesto all'AIFA come procedere
+    - Chiara:
+      - Iter autorizzativo tutto da fare (comitato scientifico, comitato etico, AIFA)
+    - Costi:
+      - Assicurazione: ~6k (a paziente? in totale?)
+      - Ittrio: 1.5k a dose (si risparmia facendo i due pazienti uno la mattina uno la sera?)
+      - Ricovero: SSN (ma due in parallelo si riesce?)
+      - IEO sentono direzione scientifica ma con poca speranza di ottenre fondi. Sarebbe ovviamente molto più facile con lo sponsor (NUCLEOmed)
 
 
 - ***Action items***:
-     - Punzecchiarli ogni tanto per non far decadere la cosa
+     - IEO produce scheda di costi e vediamo se MM riesce a coprirli
   - Tenere una sonda open pronta all'occorrenza
 
 ## 3) PSMA @ Torino
