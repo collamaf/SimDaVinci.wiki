@@ -1,5 +1,7 @@
 # Sviluppo Sonda
 
+***Last update: 13-04-2021***
+
 Anche se formalmente le attività di sviluppo della sonda non hanno più alcun "cappello" INFN, ci sono ancora delle attività che vanno avanti con varia velocità e costanza:
 
 1. Sonda [open](#1---sonda-open)
@@ -129,7 +131,7 @@ Anche se formalmente le attività di sviluppo della sonda non hanno più alcun "
           
         - *8-03-21*:
         
-          - Morelli si è triggerato su questa cosa del PEEK da 100um, e sta lavorando ad una sonda "scavata" nel PEEK, mantenendo cioè la stessa idea di "cappuccio avvistato"
+          - Morelli si è triggerato su questa cosa del PEEK da 100um, e sta lavorando ad una sonda "scavata" nel PEEK, mantenendo cioè la stessa idea di "cappuccio avvitato"
         
           - Silvio ha pensato la struttura interna:
         
@@ -172,14 +174,21 @@ Anche se formalmente le attività di sviluppo della sonda non hanno più alcun "
           > Ho fatto l’acquisizione ad 1 secondo (per non rischiare di rovinare il SiPM) e la risposta dell’elettronica saturava (quindi direi che il potere “coprente” del materiale è veramente molto molto alto).
         
           - Soluzione molto promettente! Resta "solo" da capire come assemblare i vari componenti della sonda
-
+        
+        - 13-10-21:
+        
+          - Massimo sta lavorando ai tappetti di PEEK
+          - Ai 100um ci si deve arrivare a mano
+          - Silvio propone il "fruttolo":
+            - Un tutt'uno da infilare dentro il tappo, oggetto "auto consistente", tutto deve poter essere controllato con calma prima
+            - Piuttosto che col "filetto", la chiusura dietro si potrebbe fare con una colla, visto che tanto la parte preziosa è quella appunto del fruttolo
+  
   ### Prossimi passi
 
 
 - Cercare di concretizzare l'approccio "foglio nero + case PEEK":
 
-    - Prevedere per la settimana del 22 Marzo una call con Morelli per aggiornarci, a cui arriveremo con la proposta di Silvio di struttura interna
-    - A quel punto si può realizzare il prototipo e fare misure in lab-facc
+    - Massimo produce cappuccetti in PEEK (ancorché non ancora sottili 100um, ci concentriamo su tutto il resto)
 
 
 
