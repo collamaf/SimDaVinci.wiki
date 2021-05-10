@@ -8,7 +8,7 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
 3. **[Prostata](#3b-psma--bologna)** con ***68Ga-PSMA*** *@Torino* (progetto recente e molto più attivo)
    - Anche Bologna ci ha contattato per inserirsi in questo tipo di sperimentazione
 4. (molto più acerba, ma sta nascendo la strada che potrebbe portare ad applicazioni con [18F-FDG](#4-gineco-con-18f-fdg) in tumori ginecologici @Gemelli)
-5. **[Prostata](#Prostata-con-Ga-PSMA-@-IEO)** con  ***68Ga-PSMA*** *@IEO* (progetto 2021, ***"il golden goal"***) 
+5. **[Prostata](#5-Prostata-con-Ga-PSMA-@-IEO)** con  ***68Ga-PSMA*** *@IEO* (progetto 2021, ***"il golden goal"***) 
 
 ## 1) GEP-NET @ Gemelli
 - Idea che è partita mille (~4?) anni fa:
