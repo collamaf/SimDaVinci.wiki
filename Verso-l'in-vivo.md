@@ -1,6 +1,6 @@
 # Verso l'in-vivo
 
-***Last update: 13-04-2021***
+***Last update: 10-05-2021***
 
 Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
 1. **[GEP-NET](#1-gep-net--gemelli)** (pancreas) con ***DOTATOC*** *@Gemelli* (progetto direi "storico")
@@ -8,6 +8,7 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
 3. **[Prostata](#3b-psma--bologna)** con ***68Ga-PSMA*** *@Torino* (progetto recente e molto più attivo)
    - Anche Bologna ci ha contattato per inserirsi in questo tipo di sperimentazione
 4. (molto più acerba, ma sta nascendo la strada che potrebbe portare ad applicazioni con [18F-FDG](#4-gineco-con-18f-fdg) in tumori ginecologici @Gemelli)
+5. **[Prostata](#Prostata-con-Ga-PSMA-@-IEO)** con  ***68Ga-PSMA*** *@IEO* (progetto 2021, ***"il golden goal"***) 
 
 ## 1) GEP-NET @ Gemelli
 - Idea che è partita mille (~4?) anni fa:
@@ -216,8 +217,6 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
       
         - Manca la finalizzazione del parere della fisica sanitaria per la radioprotezione
       - Morelli manda documentazione aggiornata riguardo la certificazione
-      
-    
 ## 3b) PSMA @ Bologna
 
   - A dicembre eravamo stati contattati anche da Bologna, nelle persone di
@@ -276,3 +275,48 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
     - Francesco ha fatto una call con il chirurgo per capire il caso applicativo
   - *10-03-21*:
     - Fatto "Brainstorming Fluoro" per ragionare come concretizzare l'articolo
+
+## 5) Prostata con Ga-PSMA @ IEO
+
+- A marzo 2021 Francesco Ceci (ex Bologna ed ex Molinette) è diventato primario della MN dello IEO (sic..)
+- Appena insediatosi in questo ruolo mi ha chiamato per dirmi che vorrebbe sfruttare quello che è a suo dire un *"allineamento di stelle"* per portare la sonda in-vivo
+- Lui ha identificato come caso d'uso quello (ancora) della **prostata con Ga-PSMA**, che a differenza dei nostri tentativi con Y-DOTATOC ci permetterebbe di *"uscire dalla nicchia"*:
+  - Se come sappiamo bene con Y su gepnet abbiamo pazzesca efficacia, la abbiamo su casi "marginali", data la bassa incidenza di GEPNET
+  - Buttandoci nella prostata invece andremmo nel **"mainstream" della chirurgia oncologica**
+  - Il riferimento è il Prof. *Gennaro Musi*, chirurgo urologo dello IEO
+- Rispetto all'avventura Torinese:
+  - **Politica**:
+    - Ceci ha "mani libere", in quanto primario, gestore del centro di costo ecc
+    - "La sonda è già nota in IEO", dicono, e questo dovrebbe facilitare l'approvazione dei protocolli da parte del comitato etico
+    - La fisica sanitaria è riuscita ad ottenere *"autorizzazione preventiva"* all' "iniezione di radiofarmaco in sala operatoria", fino a 20 pazienti all'anno. Non è chiarissimo il motivo per cui avevano fatto questa richiesta, ma ora chiaramente fa al nostro gioco!
+    - IEO ha già a regime disponibilità di Ga-PSMA
+      - *"Il costo della dose da usare lo assorbo senza problemi..."*
+    - Dal 1 aprile il Ga-PSMA è entrato in farmacopea, e nelle nuove linee guida ci sono indicazioni (anche se "non fortisime") all'esecuzione di PET PSMA per stadiazione di pazienti ad alto rischio
+      - Significa che la PET che ci serve per arruolare il paziente "la paga SSN"
+  - **Clinica**:
+    - Qui arruoleremmo pazienti in **"prima chirurgia"** con linfonodi positivi
+    - A Torino si programmava invece di arrulare recidive candidate a linfoadenectomia di salvataggio
+      - Significa che il paziente con la recidiva ha una PET positiva per un linfonodo, e tu seguendo un template togli tutti i linfonodi della zona interessata
+      - Questa pratica della *linfoadenectomia di salvataggio* però si sta dimostrando sempre meno efficace (spesso il linfonodo non era nel template e resta li), ed è quindi sempre meno praticata
+    - L'arruolamento di pazienti in "prima chirurgia" invece porterebbe ad elevatissima statistica e quindi **rapidità** di esecuzione del protocollo
+  - **Operativa**:
+    - La chirurgia prostatica **"è solo robotica"**. C'è **però** una interessante possibilità per iniziare comunque con qualche intervento in cui usare la sonda open
+      - A volte insieme alla chiurgia robotica per la prostata si pratica una seconda incisione (*"mini laparoscopia"*), per accedere in maniera più comoda alla sede dove è atteso essere il linfonodo malato secondo la PET
+      - Si applica poi questo speciale trocar, che permette di mantenere lo "pneumoperitoneo" (cioè l'aria in pressione all'interno del paziente):
+        ![Alexis trocar](https://user-images.githubusercontent.com/19301216/117694518-88fbb800-b1bf-11eb-9930-be28339f3480.jpg)
+      - A quel punto si potrebbe infilare una sonda (con un manico decisamente più lungo), avendola inguainata, e usandola poi manualmente, mentre il chirurgo la vede nel monitor da vinci
+      - Qui un video di un intervento con questo trocar: https://www.youtube.com/watch?v=yVPndtqo3XA
+- ***Riassumendo***
+  - Fortissimo **entusiasmo** di Ceci, e direi anche del chirurgo
+  - *"Best of both worlds"* <=> *"Botte piena e moglie ubriaca"*
+    - La chirurgia è robotica, ma noi validiamo la sonda open! (per i primi 5-10pz, o finchè non è pronta la sonda dropin)
+    - Chiaramente l'interesse di tutti è muovere presto alla sonda dropin, cosa alla quale stiamo già lavorando
+    - Un successo in vivo della sonda open **fluidificherebbe moltissimo il tutto**, a partire da sorti e entusiasmo di Morelli
+  - Tutto questo a **0 costi**, sia per noi che per Morelli!
+  - INFN e Sapienza sarebbero fuori dalla sperimentazione, che si profilerebbe come uno "studio non interventistico con device" (dato in comodato d'uso gratuito da Nucleomed)
+    - Come accennato per l'altra avventura (a questo punto temo crepuscolante..) con Chiara ed Emilio, INFN e Sapienza dovrebbero solo stipulare un accordo di ricerca per la condivisione dei risultati
+  - La palla (e quindi i tempi) è totalmente in mano loro
+  - In questo senso mi sento di definire questa possibilità il ***"golden goal"*** per la sonda
+
+
+
