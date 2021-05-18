@@ -1,5 +1,7 @@
 # Scopo:
 
+***Last update: 18-05-2021***
+
 Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 
 ## Simulazioni:
@@ -92,11 +94,11 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 
 - Risultati
 	- I dati raccolti sono in un file excel:
-`/Users/chicco/Documents/NewLife/Sonda/Dati/FluoroGemelliFeb2021/MisureFluoroGemelliFeb2021.xlsx`
+	`/Users/chicco/Documents/NewLife/Sonda/Dati/FluoroGemelliFeb2021/MisureFluoroGemelliFeb2021.xlsx`
 	- Ho poi creato uno script in `jupyther lab` che usa pyroot per fittarli: 
-`/Users/chicco/Documents/NewLife/Sonda/Dati/FluoroGemelliFeb2021/AnaFluoro.ipynb`
+	`/Users/chicco/Documents/NewLife/Sonda/Dati/FluoroGemelliFeb2021/AnaFluoro.ipynb`
 	- **Scan Fondo e Scan Segnale**:
-![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/6303cd9ce3a68042591718bbea4c07b3/image.png)
+	  ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/6303cd9ce3a68042591718bbea4c07b3/image.png)
     
     - Interpretazione:
       - Andamento temporale:
@@ -143,3 +145,33 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 - Giocare sulla soglia potrebbe aiutarci, secondo questo grafico:
   ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/8ea3f7cef69ca0024fc4e9556b5d4baa/image.png)
   L'idea sarebbe che salendo in soglia si uccidono più fotoni di fondo che positroni di segnale. Certo si riducono le rate assolute, ma il rapporto potrebbe essere favorevole..
+
+## Misure al gemelli del 19-05-2021
+
+### Aspettative
+
+- Si riempie la vaschetta con 140mL di Acqua
+- Si aggiungono i 5mL della siringa
+- Si mescola (bene!)
+- Si prende da parte una siringa di 0.5mL di soluzione da usare poi all'interno
+- Si inserisce la matrioska intera chiusa con lo scotch
+- Si prende una misura di rate per consistenza con l'altra volta
+- Si inserisce la sonda a battuta
+- Si avvia acquisizione con oscilloscopio: **fondo**
+  - Prima check rate
+  - Sampling da ~10minuti
+- Si apre la matrioska e si inserisce il F nella cavità interna
+- Si inserisce la sonda a battuta
+- Si avvia acquisizione con oscilloscopio: **fondo + segnale** 
+  - Prima check rate
+  - Sampling da ~10minuti
+- Si apre la matrioska
+- Si inserisce il tappino di PVC
+- Si avvia acquisizione con oscilloscopio: **fondo + segnale tappato**
+  - Prima check rate
+  - Sampling da ~10minuti
+- Si toglie la matrioska dalla vasca
+- Si toglie il tappino
+- Si avvia acquisizione con oscilloscopio: **solo fondo**
+  - Prima check rate
+  - Sampling da ~10minuti
