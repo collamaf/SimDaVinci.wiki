@@ -1,6 +1,6 @@
 # Scopo:
 
-***Last update: 18-05-2021***
+***Last update: 21-05-2021***
 
 Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 
@@ -91,7 +91,6 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 		- Tolto tutto il fluoro dalla matriosca, abbiamo riempito la cavità interna al catafalco con circa 0.5mL di Fluoro e fatto misure da 60s variando la soglia
 	- **Scan Segnale **:
 		- Riportata la soglia al valore iniziale (6.2) abbiamo fatto misure sul segnale: 10s di acquisizione e 10s di attesa prima della misura successiva, per un totale di 154 misure (~50min)
-
 - Risultati
 	- I dati raccolti sono in un file excel:
 	`/Users/chicco/Documents/NewLife/Sonda/Dati/FluoroGemelliFeb2021/MisureFluoroGemelliFeb2021.xlsx`
@@ -112,20 +111,19 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 - **Scan Soglia Fondo**:
   ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/753cb653650075e08b0ff33a13d86364/image.png)
     - Interpretazione:
-    	- Il range di soglia accessibile tramite interfaccia software (5-20mV) corrisponde probabilmente ad un range parecchio ridotto in termini di energia depositata, visto che porta max ad una caduta del 20% del segnale. Infatti la simulazione diceva che:
-  
-    	  ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/6fb7ba3b43440cb8b7aedb0d1e0c0c30/image.png)
-	  	- Se vogliamo studiare la possibilità di giocare con la soglia bisogna poterla spingere più avanti
+         - Il range di soglia accessibile tramite interfaccia software (5-20mV) corrisponde probabilmente ad un range parecchio ridotto in termini di energia depositata, visto che porta max ad una caduta del 20% del segnale. Infatti la simulazione diceva che:
+      - ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/6fb7ba3b43440cb8b7aedb0d1e0c0c30/image.png)
+      - Se vogliamo studiare la possibilità di giocare con la soglia bisogna poterla spingere più avanti
 - **Scan Altezza Fluoro**:
   ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/7b8e61df1125ac2b779105a349ea20a5/image.png)
-    - Interpretazione:
-    	- L'andamento è interessante, forse lineare nella parte centrale, sicuramente non nella parte iniziale (destra) e sopratutto nella parte finale, cioè quando resta poco volume
-    	- Questo torna grosso modo con quanto visto nel Monte Carlo, anche se è difficile fare un confronto preciso per la solita storia della misurazione sperimentale dell'altezza del liquido. Tuttavia l'andamento trovato potrebbe tornare con questo grafico: ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/4e305269d1e9b0c81d8ed43737ce884b/image.png) 
-	        		- Tagliando da destra, prima togli roba in modo marginale, nella parte centrale più massicciamente, e poi togli poco perche il grosso viene da quello che sta sotto la sonda... 	
+  - Interpretazione:
+         	- L'andamento è interessante, forse lineare nella parte centrale, sicuramente non nella parte iniziale (destra) e sopratutto nella parte finale, cioè quando resta poco volume
+         - Questo torna grosso modo con quanto visto nel Monte Carlo, anche se è difficile fare un confronto preciso per la solita storia della misurazione sperimentale dell'altezza del liquido. Tuttavia l'andamento trovato potrebbe tornare con questo grafico: ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/4e305269d1e9b0c81d8ed43737ce884b/image.png) 
+                 		- Tagliando da destra, prima togli roba in modo marginale, nella parte centrale più massicciamente, e poi togli poco perche il grosso viene da quello che sta sotto la sonda... 	
 - **Scan Soglia Segnale**:
   ![](https://trello-attachments.s3.amazonaws.com/5e553388c408d58a822784be/6026b87ca1283c65c0d1d7c0/748a36d3a6de7c21c94c9e32c863270b/image.png)
     - Interpretazione:
-    	- Qui ci siamo fermati presto perche abbiamo visto che al max la rate scendeva di un 15%. Vale lo stesso discorso di sopra (bisogna poter salire di più in soglia)
+        	- Qui ci siamo fermati presto perche abbiamo visto che al max la rate scendeva di un 15%. Vale lo stesso discorso di sopra (bisogna poter salire di più in soglia)
 
 ## Riassunto finale misure al gemelli
 - Ottimo accordo col Monte Carlo nella rate attesa per le misure di fondo (era lo **scopo principale** di queste misure!). L'accordo meno buono su quelle di segnale fa sospettare qualche effetto sperimentale (data la geometria, anche una piccola variazione del volume usato come sorgente cambia parecchio l'angolo solido)
