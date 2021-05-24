@@ -9,7 +9,7 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
  - Segnale:
     - Volumetto di d=6mm, h=7mm, V=0.2mL
  - Fondo vicino:
-    - Columetto di d=20mm, h=10mm, V=3.14mL
+    - Volumetto di d=20mm, h=10mm, V=3.14mL
 - Per il "Fondo Lontano" ho usato una simulazione in due step: GAMOS+GEANT:
    - **GAMOS**
      - Prendo PET/CT di un paziente con piccola massa tumorale nell'utero
