@@ -1,6 +1,6 @@
 # Scopo:
 
-***Last update: 21-05-2021***
+***Last update: 24-05-2021***
 
 Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 
@@ -146,30 +146,54 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 
 ## Misure al gemelli del 19-05-2021
 
-### Aspettative
+### Cosa abbiamo fatto
 
-- Si riempie la vaschetta con 140mL di Acqua
-- Si aggiungono i 5mL della siringa
-- Si mescola (bene!)
-- Si prende da parte una siringa di 0.5mL di soluzione da usare poi all'interno
-- Si inserisce la matrioska intera chiusa con lo scotch
-- Si prende una misura di rate per consistenza con l'altra volta
-- Si inserisce la sonda a battuta
-- Si avvia acquisizione con oscilloscopio: **fondo**
-  - Prima check rate
-  - Sampling da ~10minuti
-- Si apre la matrioska e si inserisce il F nella cavità interna
-- Si inserisce la sonda a battuta
-- Si avvia acquisizione con oscilloscopio: **fondo + segnale** 
-  - Prima check rate
-  - Sampling da ~10minuti
-- Si apre la matrioska
-- Si inserisce il tappino di PVC
-- Si avvia acquisizione con oscilloscopio: **fondo + segnale tappato**
-  - Prima check rate
-  - Sampling da ~10minuti
-- Si toglie la matrioska dalla vasca
-- Si toglie il tappino
-- Si avvia acquisizione con oscilloscopio: **solo fondo**
-  - Prima check rate
-  - Sampling da ~10minuti
+- Riempita vaschetta (nera) con 140mL di Acqua
+- Svuotata al suo interno siringa F18 e mescolato:
+  - 0.41 mCi @11.02 del 19-05-21 in ~5mL
+- Con la stessa siringa abbiamo estratto ~1mL per usarlo poi all'interno del contenitore
+- Impostazioni:
+  - Soglia 4 mV
+  - Divisione segnale 20 mV
+  - Divisione tempo 100 ns
+- **Fondo Lontano**
+  - Acquisite ~100k forme d'onda
+  - Fatto tentativo con soglia più bassa (2mV) per vedere se saliva la spike a bassa energia
+- **Segnale**
+  - Tolta la matriosca dalla vasca
+  - Riempito l'interno della matriosa, tenuto fuori dalla vasca
+  - Acquisite ~70k forme d'onda
+- **Segnale + Fondo Lontano**
+  - Inserita matriosca nella vasca
+  - Acquisite XXk forme d'onda
+- **"TAPPO" = Fondo Vicino + Fondo Lontano**
+  - Tolta matriosca da vasca
+  - Inserito tappo in PVC
+  - Inserita matriosca nella vasca
+  - Acquisite XXk forme d'onda
+- **RISULTATI**
+
+<img width="923" alt="image" src="https://user-images.githubusercontent.com/19301216/119328851-d6c6f480-bc84-11eb-95a0-b17a643741ba.png">
+
+
+
+<img width="1016" alt="image" src="https://user-images.githubusercontent.com/19301216/119329040-14c41880-bc85-11eb-953a-4dded20897ad.png">
+
+![image-20210524114236007](/Users/chicco/Library/Application Support/typora-user-images/image-20210524114236007.png)
+
+![image-20210524114300598](/Users/chicco/Library/Application Support/typora-user-images/image-20210524114300598.png)
+
+### Comprensione
+
+#### Cose capite
+
+- Come atteso il rapporto segnale rumore migliora all'aumentare della soglia:
+  - *Questo significa che aumentando la soglia si uccidono più eventi di fondo (fotoni) che di segnale (positroni)*
+  - L'effettiva utilità di questo fenomeno dipende però dalla rate assoluta con cui abbiamo a che fare nel dato contesto
+    - È palese che con soglia infinita se conto 1 è da positrone.. ma se conto 1 non ci faccio niente :D
+
+#### Cose da capire
+
+- Perche nei dati gli spettri sembrano partire da 8mV, quando la soglia era impostata a 4mV?
+  - Questo ha un ruolo fondamentale e va capito, perche altrimenti mi è difficile cercare la "calibrazione" fra mV e energia depositata nel MC..
+  - <img width="528" alt="image" src="https://user-images.githubusercontent.com/19301216/119329973-07f3f480-bc86-11eb-9df0-e92cfb92425d.png">
