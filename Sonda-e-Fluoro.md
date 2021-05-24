@@ -1,8 +1,7 @@
 # Scopo:
+Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 
 ***Last update: 24-05-2021***
-
-Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 
 ## Simulazioni:
 
