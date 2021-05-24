@@ -178,9 +178,8 @@ Capire come si comporta la sonda col Fluoro in possibile RGS beta+
 
 <img width="1016" alt="image" src="https://user-images.githubusercontent.com/19301216/119329040-14c41880-bc85-11eb-953a-4dded20897ad.png">
 
-![image-20210524114236007](/Users/chicco/Library/Application Support/typora-user-images/image-20210524114236007.png)
+<img width="998" alt="image" src="https://user-images.githubusercontent.com/19301216/119332305-af722680-bc88-11eb-94ea-2b92c2f400ac.png">
 
-![image-20210524114300598](/Users/chicco/Library/Application Support/typora-user-images/image-20210524114300598.png)
 
 ### Comprensione
 
