@@ -1,6 +1,6 @@
 # Sviluppo Nuovi Radio Farmaci
 
-***Last update: 26-03-2021***
+***Last update: 09-07-2021***
 
 ## Obiettivo
 
@@ -111,13 +111,13 @@ Due strade sono state avviate:
       > For your information, one of our previous post-docs did some preliminary studies with 90Y-labeled nanobodies and could assess the uptake in different organs/tiissues with our gamma counter. The results were nevertheless a bit variable (for the reasons discussed in the meeting), but stiill usable. It will thus require a bit of optimization/standardization but thus feasible. Of course we will also include the alpha-camera.
 
   - *18-02-21*
-  
+
     - Giordano li sollecita
     
   - *24-03-21*
-  
+
     - Giordano sollecita di nuovo:
-  
+
     > Dear Sophie, dear Peter,
     >
     > we in Rome are anxious to proceed with our common research plans; please accept my kind reminder as to try to obtain an agreement proof by your contract department.
@@ -125,22 +125,22 @@ Due strade sono state avviate:
     > Sincerely,
     
   - *25-03-21*
-  
+
     - Sophie risponde mandandoci il draft e chiedendo:
-  
+
     > We just have a few more questions that need clarification:
     >
     > - Will the antibody already be DOTA-conjugated or do we need to do that here?
     > - I do not recall from our meeting, but did you have a specific cell line in mind for the tumor model, or should we purchase one? 
     > - Do you have any price offer for the 90Y? (now an indicative prize is included, but should be adapted to the prize of the company). 
-  
+
     - Questi i files:
-  
+
       [24032021_Project description and costs.docx](https://github.com/collamaf/SimDaVinci/files/6203824/24032021_Project.description.and.costs.docx)
       [Research collaboration agreement.docx](https://github.com/collamaf/SimDaVinci/files/6203826/Research.collaboration.agreement.docx)
-  
+
   - *26-03-21*
-  
+
     - Riunione Francesco Riccardo e Dante per ragionare sui documenti ricevuti e i prossimi passi:
       - Impressione che sia ottima chance ("imperdibile"), costo e tipo sembrano compatibili con POC mise
       - Alla riunione di settimana prox (kickoff POC MISE) chiederemo se il tipo di spesa è ammesso
@@ -153,8 +153,52 @@ Due strade sono state avviate:
           - Chiediamo a INFN se è troppo sbilanciato
           - In caso possiamo provare a trattare, ma ricordando che loro hanno il coltello dalla parte del manico
       - Fatto doodle per riunione con gruppo settimana prox in cui raccogliere la risposta per i belgi
+    
+  - *09-07-21*
 
-
+    - Riunione con VUB, tutti quasi al completo, per ricapitolare la situazione
+    - Burocrazia:
+      - La versione INFN-pre-approved dell'accordo è ora in mano a VUB. I loro uffici sono in ferie, tornano ad agosto, quando guardaranno il file. Se tutto va bene la collaborazione potrebbe partire dal 1 settembre
+    - Fisica:
+      - Abbiamo provato a chiarire i nostri dubbi: *come usereste i vostri strumenti per fare questa misura?*
+      - Abbiamo capito che la cosa più simile che hanno fatto finora (ma sembra non pubblicata) è la dosimetria su I131, quindi beta/gamma emittente:
+        - Sacrificio animale
+        - L'organo viene estratto e inserito in un HpGe mediante una fialetta (eventualmente ricoperto d'acqua)
+        - L'HpGe dà una lettura (normalizzata per la geometria) dell'attività totale del campone
+        - Il campione viene poi congelato (con una specie di abbattitore, in pochi minuti), e fatto a fettine di 10um
+        - Le fettine vengono messe (anche più d'una una accanto all'altra) sulla camera, dove si acquisiscono le immagini
+        - Queste immagini non sono "calibrate in senso assoluto", ma usate per capire come il totale di attività si divide fra le fette
+        - La normalizzazione della dose/attività si fa pesando l'organo (quindi il volume non si misura mai)
+      - Rispetto a questo caso I131, Y90 presenta fondamentalmente la difficoltà di non avere il gamma, e di dover quindi basare sulla breem la misurazione con HpGe
+        - Loro ci hanno mostrato simulazioni monte carlo fatte (sembra appositamente) per capire se si riesce (a misurare A tot con la brem), e sembra di si
+          - Ci sarà da trovare il giusto compromesso di distanza rivelatore-campione
+            - Più vicino è più conteggi vedi, ma più perdi la approssimazione di "organo sferico"
+      - Come siamo rimasti:
+        - Per capire se la loro metodica funziona con un beta meno puro inizieremo (*"appena possibile dopo l'approvazione dell'accordo"*, *"maybe September?"*) con dei test con **agar-agar con 32P** 
+          - Emettitore sempre puro beta-
+          - Un po' meno energia (1.6 MeV) ma:
+            - Emivita di giorni, quindi permette più misure
+            - Costa meno (e, a quanto pare, *we can pay for it*)
+          - Procedura immaginata:
+            - Si crea una "caramella" di agar-agar-P32
+            - Si creano volumetti "simil organo"
+              - All'ordine zero che ne riproducano attività e volume
+              - Poi magari inseguiremo anche la forma
+            - Con questi volumetti si prova la catena di misure:
+              - HpGe (con annessa simulazione)
+              - Congelamento, fettine, iQuid camera
+        - In base ai risultati della campagna agar-P32 decideremo se
+          - Procedere con agar-Y90
+          - Procedere direttamente con i topo
+          - (Non procedere...)
+      - Considerazioni generali:
+        - Loro sembrano sinceramente interessati alla cosa, come si vede dal fatto che il dottorando ha fatto delle simulazioni appositamente per noi
+        - In realtà se il passaggio HpGe funziona quello con iQuid camera forse esula anche dalle nostre necessità
+          - A noi interessa la dose media all'organo, non la sua anisotropia interna
+          - Pare però chiaro che non conviene far notare troppo questo aspetto, in quanto è molto probabilmente quello che spiega il loro interesse (validare la camera anche su beta meno puro)
+    - Quindi, riassumendo:
+      - Speriamo sia la volta buona per la firma del **contratto**, nel frattempo
+      - Immaginiamo una spedizione di 2-3gg in belgio in cui almeno Riccardo va a provare agar-agar-P32
 
 
 
