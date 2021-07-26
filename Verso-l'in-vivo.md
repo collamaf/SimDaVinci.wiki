@@ -336,6 +336,8 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
         - Pensa a copertura più "elegante" della sonda
       - Roma-Nucleomed
         - Finalizzazione drop-in
+      - Roma
+        - Impostazione accordo di ricerca collaborativa con IEO per condivisione risultati (visto che noi non partecipiamo alla sperimentazione)
 
 
 
