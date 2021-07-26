@@ -1,6 +1,6 @@
 # Verso l'in-vivo
 
-***Last update: 10-05-2021***
+***Last update: 22-07-2021***
 
 Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
 1. **[GEP-NET](#1-gep-net--gemelli)** (pancreas) con ***DOTATOC*** *@Gemelli* (progetto direi "storico")
@@ -317,6 +317,25 @@ Allo stato attuale abbiamo 3+1 percorsi "attivi" per portare la sonda in-vivo:
     - Come accennato per l'altra avventura (a questo punto temo crepuscolante..) con Chiara ed Emilio, INFN e Sapienza dovrebbero solo stipulare un accordo di ricerca per la condivisione dei risultati
   - La palla (e quindi i tempi) è totalmente in mano loro
   - In questo senso mi sento di definire questa possibilità il ***"golden goal"*** per la sonda
+- **Ultimi aggiornamenti**
+  - *22-lug-2021*:
+    - Francesco e Massimo sono stati a IEO, incontrando Ceci, Musi, Grana, Bertani e Ferrari
+    - Provato sul campo che la sonda "open-lunga" entra in quel trocar
+      - Sicuro entra da lì, in realtà potrebbe anche entrare da un trocar da 15mm messo su uno degli accessi da vinci:
+        - PRO: non rubiamo spazio alla telecamera, e l'intervento cambia ancora meno rispetto allo standard
+        - CONTRO: non hanno questo tipo di trocar, ma dicono che lo recuperavano
+    - Possiamo quindi confermare il piano previsto, e cioè:
+      - Y-DOTATOC:
+        - Due pazienti in chirurgia open, sperabilmente come primi casi
+      - PSMA:
+        - Protocollo con 20 pazienti, di cui ~5 con questa sonda lunga, per poi passare alla dropin
+    - Prossimi passi:
+      - IEO
+        - Sottomette protocollo al comitato etico "entro luglio"
+        - Rimedia trocar da 15
+        - Pensa a copertura più "elegante" della sonda
+      - Roma-Nucleomed
+        - Finalizzazione drop-in
 
 
 
