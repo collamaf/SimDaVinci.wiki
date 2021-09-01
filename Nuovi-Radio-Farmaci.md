@@ -1,6 +1,6 @@
 # Sviluppo Nuovi Radio Farmaci
 
-***Last update: 09-07-2021***
+***Last update: 30-08-2021***
 
 ## Obiettivo
 
@@ -189,7 +189,7 @@ Due strade sono state avviate:
               - Congelamento, fettine, iQuid camera
         - In base ai risultati della campagna agar-P32 decideremo se
           - Procedere con agar-Y90
-          - Procedere direttamente con i topo
+          - Procedere direttamente con il topo
           - (Non procedere...)
       - Considerazioni generali:
         - Loro sembrano sinceramente interessati alla cosa, come si vede dal fatto che il dottorando ha fatto delle simulazioni appositamente per noi
@@ -199,6 +199,15 @@ Due strade sono state avviate:
     - Quindi, riassumendo:
       - Speriamo sia la volta buona per la firma del **contratto**, nel frattempo
       - Immaginiamo una spedizione di 2-3gg in belgio in cui almeno Riccardo va a provare agar-agar-P32
+    
+  - *30-08-21*
+  
+    - Sophie ci ha scritto chiedendoci nomi ed indirizzi email di chi deve firmare l'accordo
+    - Possiamo quindi assumere che la bozza sia stata recepita da loro così come proposta da noi
+    - "Prossima settimana" Riccardo organizzza un meeting per ripartire, in particolare
+      - Organizzare primo viaggio belga (test con agar-P32)
+      - Far partire gli acquisti
+    - 
 
 
 
